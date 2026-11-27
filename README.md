@@ -78,3 +78,7 @@ Record a new replay: run a scenario in Live mode, then copy `backend/runs/<id>.j
 ## Adding a team
 
 Write a `TeamExecutor`, give it an `AgentSkill`, add it to `TEAMS` in `config.py` and to `TEAMS` in `frontend/src/lib/layout.ts`. Any team that calls `discover("<your-skill>")` will find it at runtime. The framework inside is your choice.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
