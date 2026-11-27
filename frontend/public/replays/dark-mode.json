@@ -1,0 +1,3032 @@
+{
+ "id": "20261127-141423-af94",
+ "prompt": "Add a dark-mode toggle to our app",
+ "config": {
+  "prompt": "Add a dark-mode toggle to our app",
+  "qaFailOnce": true,
+  "askHuman": true,
+  "brain": "mock"
+ },
+ "recordedAt": 1795769090262,
+ "cards": {
+  "qa": {
+   "name": "QA Team",
+   "description": "QA team led by the QA Lead. Internally a LlamaIndex Workflows system (UI Tester, API Tester, A11y Tester). Exposed to other teams only through A2A.",
+   "supportedInterfaces": [
+    {
+     "url": "http://127.0.0.1:8703/",
+     "protocolBinding": "JSONRPC",
+     "protocolVersion": "1.0"
+    }
+   ],
+   "provider": {
+    "url": "http://localhost",
+    "organization": "A2A Constellation demo"
+   },
+   "version": "1.0.0",
+   "capabilities": {
+    "streaming": true
+   },
+   "defaultInputModes": [
+    "text/plain",
+    "application/json"
+   ],
+   "defaultOutputModes": [
+    "text/plain",
+    "application/json"
+   ],
+   "skills": [
+    {
+     "id": "test-build",
+     "name": "Test a build",
+     "description": "Runs UI, API and accessibility suites in parallel and returns a verdict with defects.",
+     "tags": [
+      "qa",
+      "testing",
+      "a11y"
+     ],
+     "examples": [
+      "Please test this build"
+     ]
+    }
+   ]
+  },
+  "product": {
+   "name": "Product Team",
+   "description": "Product team led by the Product Manager. Internally a LangGraph system (Usage Analyst, Research Analyst). Exposed to other teams only through A2A.",
+   "supportedInterfaces": [
+    {
+     "url": "http://127.0.0.1:8701/",
+     "protocolBinding": "JSONRPC",
+     "protocolVersion": "1.0"
+    }
+   ],
+   "provider": {
+    "url": "http://localhost",
+    "organization": "A2A Constellation demo"
+   },
+   "version": "1.0.0",
+   "capabilities": {
+    "streaming": true
+   },
+   "defaultInputModes": [
+    "text/plain",
+    "application/json"
+   ],
+   "defaultOutputModes": [
+    "text/plain",
+    "application/json"
+   ],
+   "skills": [
+    {
+     "id": "define-feature",
+     "name": "Define a feature",
+     "description": "Turns a feature request into a spec with acceptance criteria, then drives delivery.",
+     "tags": [
+      "product",
+      "spec",
+      "prd"
+     ],
+     "examples": [
+      "Add a dark-mode toggle to our app"
+     ]
+    }
+   ]
+  },
+  "engineering": {
+   "name": "Engineering Team",
+   "description": "Engineering team led by the Eng Manager. Internally a CrewAI Flows system (Tech Lead, Frontend Dev, Backend Dev). Exposed to other teams only through A2A.",
+   "supportedInterfaces": [
+    {
+     "url": "http://127.0.0.1:8702/",
+     "protocolBinding": "JSONRPC",
+     "protocolVersion": "1.0"
+    }
+   ],
+   "provider": {
+    "url": "http://localhost",
+    "organization": "A2A Constellation demo"
+   },
+   "version": "1.0.0",
+   "capabilities": {
+    "streaming": true
+   },
+   "defaultInputModes": [
+    "text/plain",
+    "application/json"
+   ],
+   "defaultOutputModes": [
+    "text/plain",
+    "application/json"
+   ],
+   "skills": [
+    {
+     "id": "build-feature",
+     "name": "Build a feature",
+     "description": "Implements a spec end to end (frontend + backend), gets it tested, returns a diff.",
+     "tags": [
+      "engineering",
+      "code",
+      "build"
+     ],
+     "examples": [
+      "Build this spec: dark-mode toggle"
+     ]
+    }
+   ]
+  },
+  "security": {
+   "name": "Security Team",
+   "description": "Security team led by the Security Lead. Internally a Plain Python (no framework) system (AppSec Reviewer). Exposed to other teams only through A2A.",
+   "supportedInterfaces": [
+    {
+     "url": "http://127.0.0.1:8704/",
+     "protocolBinding": "JSONRPC",
+     "protocolVersion": "1.0"
+    }
+   ],
+   "provider": {
+    "url": "http://localhost",
+    "organization": "A2A Constellation demo"
+   },
+   "version": "1.0.0",
+   "capabilities": {
+    "streaming": true
+   },
+   "defaultInputModes": [
+    "text/plain",
+    "application/json"
+   ],
+   "defaultOutputModes": [
+    "text/plain",
+    "application/json"
+   ],
+   "skills": [
+    {
+     "id": "security-review",
+     "name": "Security review",
+     "description": "Reviews a code change for injection, data exposure and supply-chain risk.",
+     "tags": [
+      "security",
+      "appsec",
+      "review"
+     ],
+     "examples": [
+      "Security review requested for this diff"
+     ]
+    }
+   ]
+  }
+ },
+ "events": [
+  {
+   "type": "run.start",
+   "run": "20261127-141423-af94",
+   "ts": 1795769063721,
+   "team": "human",
+   "prompt": "Add a dark-mode toggle to our app",
+   "config": {
+    "qaFailOnce": true,
+    "askHuman": true,
+    "brain": "mock"
+   },
+   "seq": 4
+  },
+  {
+   "type": "a2a.discover",
+   "run": "20261127-141423-af94",
+   "ts": 1795769063757,
+   "team": "human",
+   "frm": "human",
+   "to": "product",
+   "skill": "define-feature",
+   "card": {
+    "name": "Product Team",
+    "description": "Product team led by the Product Manager. Internally a LangGraph system (Usage Analyst, Research Analyst). Exposed to other teams only through A2A.",
+    "supportedInterfaces": [
+     {
+      "url": "http://127.0.0.1:8701/",
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "1.0"
+     }
+    ],
+    "provider": {
+     "url": "http://localhost",
+     "organization": "A2A Constellation demo"
+    },
+    "version": "1.0.0",
+    "capabilities": {
+     "streaming": true
+    },
+    "defaultInputModes": [
+     "text/plain",
+     "application/json"
+    ],
+    "defaultOutputModes": [
+     "text/plain",
+     "application/json"
+    ],
+    "skills": [
+     {
+      "id": "define-feature",
+      "name": "Define a feature",
+      "description": "Turns a feature request into a spec with acceptance criteria, then drives delivery.",
+      "tags": [
+       "product",
+       "spec",
+       "prd"
+      ],
+      "examples": [
+       "Add a dark-mode toggle to our app"
+      ]
+     }
+    ]
+   },
+   "seq": 5
+  },
+  {
+   "type": "a2a.request",
+   "run": "20261127-141423-af94",
+   "ts": 1795769063758,
+   "team": "human",
+   "frm": "human",
+   "to": "product",
+   "method": "SendStreamingMessage",
+   "label": "Feature request",
+   "text": "Add a dark-mode toggle to our app",
+   "taskId": null,
+   "payload": {
+    "jsonrpc": "2.0",
+    "method": "SendStreamingMessage",
+    "params": {
+     "message": {
+      "messageId": "6713f612-4721-4780-93d6-f467b15e046e",
+      "role": "ROLE_USER",
+      "parts": [
+       {
+        "text": "Add a dark-mode toggle to our app"
+       }
+      ],
+      "metadata": {
+       "demo": {
+        "askHuman": true,
+        "qaFailOnce": true,
+        "brain": "mock"
+       },
+       "request": "Add a dark-mode toggle to our app",
+       "run": "20261127-141423-af94"
+      }
+     }
+    }
+   },
+   "seq": 6
+  },
+  {
+   "type": "internal.msg",
+   "run": "20261127-141423-af94",
+   "ts": 1795769063783,
+   "team": "product",
+   "frm": "START",
+   "to": "Research Analyst",
+   "text": "request = Add a dark-mode toggle to our app",
+   "via": "LangGraph state",
+   "seq": 7
+  },
+  {
+   "type": "a2a.event",
+   "run": "20261127-141423-af94",
+   "ts": 1795769063829,
+   "team": "product",
+   "frm": "product",
+   "to": "human",
+   "payload": {
+    "task": {
+     "id": "fbf96b11-7276-4616-820e-786ec4004188",
+     "contextId": "2797c2b8-1dd6-4ed9-ba4a-65fd1017f2aa",
+     "status": {
+      "state": "TASK_STATE_SUBMITTED"
+     }
+    }
+   },
+   "kind": "task",
+   "state": "submitted",
+   "taskId": "fbf96b11-7276-4616-820e-786ec4004188",
+   "seq": 8
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769063783,
+   "team": "product",
+   "agent": "Research Analyst",
+   "state": "busy",
+   "note": "research",
+   "seq": 9
+  },
+  {
+   "type": "a2a.event",
+   "run": "20261127-141423-af94",
+   "ts": 1795769063831,
+   "team": "product",
+   "frm": "product",
+   "to": "human",
+   "payload": {
+    "statusUpdate": {
+     "taskId": "fbf96b11-7276-4616-820e-786ec4004188",
+     "contextId": "2797c2b8-1dd6-4ed9-ba4a-65fd1017f2aa",
+     "status": {
+      "state": "TASK_STATE_WORKING",
+      "message": {
+       "messageId": "46c3d1cf-66e9-49b9-8630-77f2da8729d4",
+       "contextId": "2797c2b8-1dd6-4ed9-ba4a-65fd1017f2aa",
+       "taskId": "fbf96b11-7276-4616-820e-786ec4004188",
+       "role": "ROLE_AGENT",
+       "parts": [
+        {
+         "text": "Product team analysing the request"
+        }
+       ]
+      },
+      "timestamp": "2026-11-27T08:44:23.779234Z"
+     }
+    }
+   },
+   "kind": "status_update",
+   "state": "working",
+   "text": "Product team analysing the request",
+   "taskId": "fbf96b11-7276-4616-820e-786ec4004188",
+   "seq": 10
+  },
+  {
+   "type": "internal.msg",
+   "run": "20261127-141423-af94",
+   "ts": 1795769063783,
+   "team": "product",
+   "frm": "START",
+   "to": "Usage Analyst",
+   "text": "request = Add a dark-mode toggle to our app",
+   "via": "LangGraph state",
+   "seq": 11
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769063783,
+   "team": "product",
+   "agent": "Usage Analyst",
+   "state": "busy",
+   "note": "usage-analysis",
+   "seq": 12
+  },
+  {
+   "type": "cost",
+   "run": "20261127-141423-af94",
+   "ts": 1795769064586,
+   "team": "product",
+   "agent": "Usage Analyst",
+   "mode": "mock",
+   "model": "mock",
+   "tokensIn": 76,
+   "tokensOut": 45,
+   "usd": 0.0,
+   "estHaikuUsd": 3.01e-05,
+   "seq": 13
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769064586,
+   "team": "product",
+   "agent": "Usage Analyst",
+   "state": "idle",
+   "note": "Usage signal: 38% of sessions start after 7pm local time; 21% of users run OS dark mode.",
+   "seq": 14
+  },
+  {
+   "type": "internal.msg",
+   "run": "20261127-141423-af94",
+   "ts": 1795769064586,
+   "team": "product",
+   "frm": "Usage Analyst",
+   "to": "Product Manager",
+   "text": "Usage signal: 38% of sessions start after 7pm local time; 21% of users run OS dark mode.\nSupport tickets: 47 'too bright' complaints last quarter, top-5 request on the feedback board.",
+   "via": "LangGraph state",
+   "seq": 15
+  },
+  {
+   "type": "cost",
+   "run": "20261127-141423-af94",
+   "ts": 1795769064834,
+   "team": "product",
+   "agent": "Research Analyst",
+   "mode": "mock",
+   "model": "mock",
+   "tokensIn": 75,
+   "tokensOut": 42,
+   "usd": 0.0,
+   "estHaikuUsd": 2.85e-05,
+   "seq": 16
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769064834,
+   "team": "product",
+   "agent": "Research Analyst",
+   "state": "idle",
+   "note": "Competitive scan: 9/10 peer apps ship a theme toggle; 7/10 default to the OS setting.",
+   "seq": 17
+  },
+  {
+   "type": "internal.msg",
+   "run": "20261127-141423-af94",
+   "ts": 1795769064834,
+   "team": "product",
+   "frm": "Research Analyst",
+   "to": "Product Manager",
+   "text": "Competitive scan: 9/10 peer apps ship a theme toggle; 7/10 default to the OS setting.\nAccessibility: dark palettes must still hit WCAG AA contrast (4.5:1 for body text).",
+   "via": "LangGraph state",
+   "seq": 18
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769064836,
+   "team": "product",
+   "agent": "Product Manager",
+   "state": "busy",
+   "note": "acceptance-criteria",
+   "seq": 19
+  },
+  {
+   "type": "cost",
+   "run": "20261127-141423-af94",
+   "ts": 1795769066093,
+   "team": "product",
+   "agent": "Product Manager",
+   "mode": "mock",
+   "model": "mock",
+   "tokensIn": 166,
+   "tokensOut": 82,
+   "usd": 0.0,
+   "estHaikuUsd": 5.7600000000000004e-05,
+   "seq": 20
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769066093,
+   "team": "product",
+   "agent": "Product Manager",
+   "state": "idle",
+   "note": "Spec: Dark-mode toggle",
+   "seq": 21
+  },
+  {
+   "type": "a2a.event",
+   "run": "20261127-141423-af94",
+   "ts": 1795769066113,
+   "team": "product",
+   "frm": "product",
+   "to": "human",
+   "payload": {
+    "artifactUpdate": {
+     "taskId": "fbf96b11-7276-4616-820e-786ec4004188",
+     "contextId": "2797c2b8-1dd6-4ed9-ba4a-65fd1017f2aa",
+     "artifact": {
+      "artifactId": "2e947b9a-66bf-49db-ae1e-44f26e4e882d",
+      "name": "spec.md",
+      "parts": [
+       {
+        "text": "# Spec: Dark-mode toggle\n1. A toggle in Settings > Appearance switches light/dark instantly, no reload.\n2. The choice persists across sessions on the same device.\n3. All text meets WCAG AA contrast in both themes.\n4. Charts and images remain legible in dark theme.\nOpen question: follow the OS setting by default, or manual only?",
+        "mediaType": "text/markdown"
+       }
+      ]
+     }
+    }
+   },
+   "kind": "artifact_update",
+   "artifact": {
+    "name": "spec.md",
+    "text": "# Spec: Dark-mode toggle\n1. A toggle in Settings > Appearance switches light/dark instantly, no reload.\n2. The choice persists across sessions on the same device.\n3. All text meets WCAG AA contrast in both themes.\n4. Charts and images remain legible in dark theme.\nOpen question: follow the OS setting by default, or manual only?",
+    "data": null
+   },
+   "taskId": "fbf96b11-7276-4616-820e-786ec4004188",
+   "seq": 22
+  },
+  {
+   "type": "a2a.discover",
+   "run": "20261127-141423-af94",
+   "ts": 1795769066135,
+   "team": "product",
+   "frm": "product",
+   "to": "engineering",
+   "skill": "build-feature",
+   "card": {
+    "name": "Engineering Team",
+    "description": "Engineering team led by the Eng Manager. Internally a CrewAI Flows system (Tech Lead, Frontend Dev, Backend Dev). Exposed to other teams only through A2A.",
+    "supportedInterfaces": [
+     {
+      "url": "http://127.0.0.1:8702/",
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "1.0"
+     }
+    ],
+    "provider": {
+     "url": "http://localhost",
+     "organization": "A2A Constellation demo"
+    },
+    "version": "1.0.0",
+    "capabilities": {
+     "streaming": true
+    },
+    "defaultInputModes": [
+     "text/plain",
+     "application/json"
+    ],
+    "defaultOutputModes": [
+     "text/plain",
+     "application/json"
+    ],
+    "skills": [
+     {
+      "id": "build-feature",
+      "name": "Build a feature",
+      "description": "Implements a spec end to end (frontend + backend), gets it tested, returns a diff.",
+      "tags": [
+       "engineering",
+       "code",
+       "build"
+      ],
+      "examples": [
+       "Build this spec: dark-mode toggle"
+      ]
+     }
+    ]
+   },
+   "seq": 23
+  },
+  {
+   "type": "a2a.event",
+   "run": "20261127-141423-af94",
+   "ts": 1795769066152,
+   "team": "product",
+   "frm": "product",
+   "to": "human",
+   "payload": {
+    "statusUpdate": {
+     "taskId": "fbf96b11-7276-4616-820e-786ec4004188",
+     "contextId": "2797c2b8-1dd6-4ed9-ba4a-65fd1017f2aa",
+     "status": {
+      "state": "TASK_STATE_WORKING",
+      "message": {
+       "messageId": "0d5d0abb-c040-49b5-a276-830c1b8f2d6e",
+       "contextId": "2797c2b8-1dd6-4ed9-ba4a-65fd1017f2aa",
+       "taskId": "fbf96b11-7276-4616-820e-786ec4004188",
+       "role": "ROLE_AGENT",
+       "parts": [
+        {
+         "text": "Delegating the spec to Engineering over A2A"
+        }
+       ]
+      },
+      "timestamp": "2026-11-27T08:44:26.135968Z"
+     }
+    }
+   },
+   "kind": "status_update",
+   "state": "working",
+   "text": "Delegating the spec to Engineering over A2A",
+   "taskId": "fbf96b11-7276-4616-820e-786ec4004188",
+   "seq": 24
+  },
+  {
+   "type": "a2a.request",
+   "run": "20261127-141423-af94",
+   "ts": 1795769066136,
+   "team": "product",
+   "frm": "product",
+   "to": "engineering",
+   "method": "SendStreamingMessage",
+   "label": "Build: spec.md",
+   "text": "Build this feature.\n\n# Spec: Dark-mode toggle\n1. A toggle in Settings > Appearance switches light/dark instantly, no reload.\n2. The choice persists across sessions on the same device.\n3. All text meets WCAG AA contrast in both themes.\n4. Charts and images remain legible in dark theme.\nOpen question: follow the OS setting by default, or manual only?",
+   "taskId": null,
+   "payload": {
+    "jsonrpc": "2.0",
+    "method": "SendStreamingMessage",
+    "params": {
+     "message": {
+      "messageId": "7addce73-61ef-4c51-9401-2286e96302c9",
+      "role": "ROLE_USER",
+      "parts": [
+       {
+        "text": "Build this feature.\n\n# Spec: Dark-mode toggle\n1. A toggle in Settings > Appearance switches light/dark instantly, no reload.\n2. The choice persists across sessions on the same device.\n3. All text meets WCAG AA contrast in both themes.\n4. Charts and images remain legible in dark theme.\nOpen question: follow the OS setting by default, or manual only?"
+       }
+      ],
+      "metadata": {
+       "run": "20261127-141423-af94",
+       "request": "Add a dark-mode toggle to our app",
+       "demo": {
+        "qaFailOnce": true,
+        "askHuman": true,
+        "brain": "mock"
+       }
+      }
+     }
+    }
+   },
+   "seq": 25
+  },
+  {
+   "type": "a2a.event",
+   "run": "20261127-141423-af94",
+   "ts": 1795769066165,
+   "team": "engineering",
+   "frm": "engineering",
+   "to": "product",
+   "payload": {
+    "task": {
+     "id": "74d79ae9-c086-4946-8bbb-7f8e101700a9",
+     "contextId": "ecd7461f-d83b-4c1b-9313-e12fc3381596",
+     "status": {
+      "state": "TASK_STATE_SUBMITTED"
+     }
+    }
+   },
+   "kind": "task",
+   "state": "submitted",
+   "taskId": "74d79ae9-c086-4946-8bbb-7f8e101700a9",
+   "seq": 26
+  },
+  {
+   "type": "a2a.event",
+   "run": "20261127-141423-af94",
+   "ts": 1795769066166,
+   "team": "engineering",
+   "frm": "engineering",
+   "to": "product",
+   "payload": {
+    "statusUpdate": {
+     "taskId": "74d79ae9-c086-4946-8bbb-7f8e101700a9",
+     "contextId": "ecd7461f-d83b-4c1b-9313-e12fc3381596",
+     "status": {
+      "state": "TASK_STATE_WORKING",
+      "message": {
+       "messageId": "f74df720-4d0e-4bac-8e28-3b6e93e05417",
+       "contextId": "ecd7461f-d83b-4c1b-9313-e12fc3381596",
+       "taskId": "74d79ae9-c086-4946-8bbb-7f8e101700a9",
+       "role": "ROLE_AGENT",
+       "parts": [
+        {
+         "text": "Engineering reviewing the spec"
+        }
+       ]
+      },
+      "timestamp": "2026-11-27T08:44:26.155327Z"
+     }
+    }
+   },
+   "kind": "status_update",
+   "state": "working",
+   "text": "Engineering reviewing the spec",
+   "taskId": "74d79ae9-c086-4946-8bbb-7f8e101700a9",
+   "seq": 27
+  },
+  {
+   "type": "a2a.event",
+   "run": "20261127-141423-af94",
+   "ts": 1795769066167,
+   "team": "engineering",
+   "frm": "engineering",
+   "to": "product",
+   "payload": {
+    "statusUpdate": {
+     "taskId": "74d79ae9-c086-4946-8bbb-7f8e101700a9",
+     "contextId": "ecd7461f-d83b-4c1b-9313-e12fc3381596",
+     "status": {
+      "state": "TASK_STATE_INPUT_REQUIRED",
+      "message": {
+       "messageId": "5bc73a0d-0340-41e3-a73b-2c3d6207cb16",
+       "contextId": "ecd7461f-d83b-4c1b-9313-e12fc3381596",
+       "taskId": "74d79ae9-c086-4946-8bbb-7f8e101700a9",
+       "role": "ROLE_AGENT",
+       "parts": [
+        {
+         "text": "Follow the OS setting by default, or manual only?"
+        }
+       ]
+      },
+      "timestamp": "2026-11-27T08:44:26.155421Z"
+     }
+    }
+   },
+   "kind": "status_update",
+   "state": "input-required",
+   "text": "Follow the OS setting by default, or manual only?",
+   "taskId": "74d79ae9-c086-4946-8bbb-7f8e101700a9",
+   "seq": 28
+  },
+  {
+   "type": "internal.msg",
+   "run": "20261127-141423-af94",
+   "ts": 1795769066167,
+   "team": "product",
+   "frm": "Product Manager",
+   "to": "Usage Analyst",
+   "text": "Follow the OS setting by default, or manual only?",
+   "via": "think() context",
+   "seq": 29
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769066167,
+   "team": "product",
+   "agent": "Usage Analyst",
+   "state": "busy",
+   "note": "consult-escalation",
+   "seq": 30
+  },
+  {
+   "type": "cost",
+   "run": "20261127-141423-af94",
+   "ts": 1795769067153,
+   "team": "product",
+   "agent": "Usage Analyst",
+   "mode": "mock",
+   "model": "mock",
+   "tokensIn": 123,
+   "tokensOut": 34,
+   "usd": 0.0,
+   "estHaikuUsd": 2.93e-05,
+   "seq": 31
+  },
+  {
+   "type": "a2a.event",
+   "run": "20261127-141423-af94",
+   "ts": 1795769067161,
+   "team": "product",
+   "frm": "product",
+   "to": "human",
+   "payload": {
+    "statusUpdate": {
+     "taskId": "fbf96b11-7276-4616-820e-786ec4004188",
+     "contextId": "2797c2b8-1dd6-4ed9-ba4a-65fd1017f2aa",
+     "status": {
+      "state": "TASK_STATE_INPUT_REQUIRED",
+      "message": {
+       "messageId": "b64126a3-4b4a-483f-8d2b-54360955a129",
+       "contextId": "2797c2b8-1dd6-4ed9-ba4a-65fd1017f2aa",
+       "taskId": "fbf96b11-7276-4616-820e-786ec4004188",
+       "role": "ROLE_AGENT",
+       "parts": [
+        {
+         "text": "Follow the OS setting by default, or manual only?"
+        }
+       ]
+      },
+      "timestamp": "2026-11-27T08:44:27.154138Z"
+     }
+    }
+   },
+   "kind": "status_update",
+   "state": "input-required",
+   "text": "Follow the OS setting by default, or manual only?",
+   "taskId": "fbf96b11-7276-4616-820e-786ec4004188",
+   "seq": 32
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769067153,
+   "team": "product",
+   "agent": "Usage Analyst",
+   "state": "idle",
+   "note": "ESCALATE: 21% of users run OS dark mode and 79% don't; the data supports either default. T",
+   "seq": 33
+  },
+  {
+   "type": "human.ask",
+   "run": "20261127-141423-af94",
+   "ts": 1795769067164,
+   "team": "human",
+   "frm": "product",
+   "question": "Follow the OS setting by default, or manual only?",
+   "taskId": "fbf96b11-7276-4616-820e-786ec4004188",
+   "options": [
+    "Follow the OS setting by default",
+    "Manual toggle only"
+   ],
+   "seq": 34
+  },
+  {
+   "type": "internal.msg",
+   "run": "20261127-141423-af94",
+   "ts": 1795769067153,
+   "team": "product",
+   "frm": "Usage Analyst",
+   "to": "Product Manager",
+   "text": "ESCALATE: 21% of users run OS dark mode and 79% don't; the data supports either default. This is a product judgement for the stakeholder.",
+   "via": "think() result",
+   "seq": 35
+  },
+  {
+   "type": "team.joining",
+   "run": null,
+   "ts": 1795769069036,
+   "team": "security",
+   "seq": 36
+  },
+  {
+   "type": "team.online",
+   "run": null,
+   "ts": 1795769070066,
+   "team": "security",
+   "card": {
+    "name": "Security Team",
+    "description": "Security team led by the Security Lead. Internally a Plain Python (no framework) system (AppSec Reviewer). Exposed to other teams only through A2A.",
+    "supportedInterfaces": [
+     {
+      "url": "http://127.0.0.1:8704/",
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "1.0"
+     }
+    ],
+    "provider": {
+     "url": "http://localhost",
+     "organization": "A2A Constellation demo"
+    },
+    "version": "1.0.0",
+    "capabilities": {
+     "streaming": true
+    },
+    "defaultInputModes": [
+     "text/plain",
+     "application/json"
+    ],
+    "defaultOutputModes": [
+     "text/plain",
+     "application/json"
+    ],
+    "skills": [
+     {
+      "id": "security-review",
+      "name": "Security review",
+      "description": "Reviews a code change for injection, data exposure and supply-chain risk.",
+      "tags": [
+       "security",
+       "appsec",
+       "review"
+      ],
+      "examples": [
+       "Security review requested for this diff"
+      ]
+     }
+    ]
+   },
+   "seq": 37
+  },
+  {
+   "type": "human.reply",
+   "run": "20261127-141423-af94",
+   "ts": 1795769072625,
+   "team": "human",
+   "answer": "Follow the OS setting by default",
+   "seq": 38
+  },
+  {
+   "type": "a2a.request",
+   "run": "20261127-141423-af94",
+   "ts": 1795769072626,
+   "team": "human",
+   "frm": "human",
+   "to": "product",
+   "method": "SendStreamingMessage",
+   "label": "Decision",
+   "text": "Follow the OS setting by default",
+   "taskId": "fbf96b11-7276-4616-820e-786ec4004188",
+   "payload": {
+    "jsonrpc": "2.0",
+    "method": "SendStreamingMessage",
+    "params": {
+     "message": {
+      "messageId": "988392c6-8c46-4c1e-9902-77f542cccd52",
+      "contextId": "2797c2b8-1dd6-4ed9-ba4a-65fd1017f2aa",
+      "taskId": "fbf96b11-7276-4616-820e-786ec4004188",
+      "role": "ROLE_USER",
+      "parts": [
+       {
+        "text": "Follow the OS setting by default"
+       }
+      ],
+      "metadata": {
+       "demo": {
+        "askHuman": true,
+        "qaFailOnce": true,
+        "brain": "mock"
+       },
+       "request": "Add a dark-mode toggle to our app",
+       "run": "20261127-141423-af94"
+      }
+     }
+    }
+   },
+   "seq": 39
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769072646,
+   "team": "product",
+   "agent": "Product Manager",
+   "state": "busy",
+   "note": "apply-decision",
+   "seq": 40
+  },
+  {
+   "type": "a2a.event",
+   "run": "20261127-141423-af94",
+   "ts": 1795769072650,
+   "team": "product",
+   "frm": "product",
+   "to": "human",
+   "payload": {
+    "statusUpdate": {
+     "taskId": "fbf96b11-7276-4616-820e-786ec4004188",
+     "contextId": "2797c2b8-1dd6-4ed9-ba4a-65fd1017f2aa",
+     "status": {
+      "state": "TASK_STATE_WORKING",
+      "message": {
+       "messageId": "4989d781-3336-4cfc-bbc4-9b68f64b176e",
+       "contextId": "2797c2b8-1dd6-4ed9-ba4a-65fd1017f2aa",
+       "taskId": "fbf96b11-7276-4616-820e-786ec4004188",
+       "role": "ROLE_AGENT",
+       "parts": [
+        {
+         "text": "Applying the human decision"
+        }
+       ]
+      },
+      "timestamp": "2026-11-27T08:44:32.646068Z"
+     }
+    }
+   },
+   "kind": "status_update",
+   "state": "working",
+   "text": "Applying the human decision",
+   "taskId": "fbf96b11-7276-4616-820e-786ec4004188",
+   "seq": 41
+  },
+  {
+   "type": "cost",
+   "run": "20261127-141423-af94",
+   "ts": 1795769073781,
+   "team": "product",
+   "agent": "Product Manager",
+   "mode": "mock",
+   "model": "mock",
+   "tokensIn": 87,
+   "tokensOut": 28,
+   "usd": 0.0,
+   "estHaikuUsd": 2.2700000000000003e-05,
+   "seq": 42
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769073781,
+   "team": "product",
+   "agent": "Product Manager",
+   "state": "idle",
+   "note": "Spec v2: criterion 5 added. Theme setting offers System, Light, Dark. Default: Follow the ",
+   "seq": 43
+  },
+  {
+   "type": "a2a.request",
+   "run": "20261127-141423-af94",
+   "ts": 1795769073781,
+   "team": "product",
+   "frm": "product",
+   "to": "engineering",
+   "method": "SendStreamingMessage",
+   "label": "Answer: product decision",
+   "text": "Product decision: Follow the OS setting by default\n\nSpec v2: criterion 5 added. Theme setting offers System, Light, Dark. Default: Follow the OS setting by default.",
+   "taskId": "74d79ae9-c086-4946-8bbb-7f8e101700a9",
+   "payload": {
+    "jsonrpc": "2.0",
+    "method": "SendStreamingMessage",
+    "params": {
+     "message": {
+      "messageId": "813869cf-2c64-4d4f-9d42-38733bad6b50",
+      "contextId": "ecd7461f-d83b-4c1b-9313-e12fc3381596",
+      "taskId": "74d79ae9-c086-4946-8bbb-7f8e101700a9",
+      "role": "ROLE_USER",
+      "parts": [
+       {
+        "text": "Product decision: Follow the OS setting by default\n\nSpec v2: criterion 5 added. Theme setting offers System, Light, Dark. Default: Follow the OS setting by default."
+       }
+      ],
+      "metadata": {
+       "run": "20261127-141423-af94",
+       "request": "Add a dark-mode toggle to our app",
+       "demo": {
+        "qaFailOnce": true,
+        "askHuman": true,
+        "brain": "mock"
+       }
+      }
+     }
+    }
+   },
+   "seq": 44
+  },
+  {
+   "type": "internal.msg",
+   "run": "20261127-141423-af94",
+   "ts": 1795769075130,
+   "team": "engineering",
+   "frm": "Eng Manager",
+   "to": "Tech Lead",
+   "text": "spec.md (Add a dark-mode toggle to our app) | decision: Follow the OS setting by default",
+   "via": "CrewAI flow state",
+   "seq": 45
+  },
+  {
+   "type": "a2a.event",
+   "run": "20261127-141423-af94",
+   "ts": 1795769075169,
+   "team": "engineering",
+   "frm": "engineering",
+   "to": "product",
+   "payload": {
+    "statusUpdate": {
+     "taskId": "74d79ae9-c086-4946-8bbb-7f8e101700a9",
+     "contextId": "ecd7461f-d83b-4c1b-9313-e12fc3381596",
+     "status": {
+      "state": "TASK_STATE_WORKING",
+      "message": {
+       "messageId": "d9cc7475-8ab0-4960-9e92-015d8aa8e893",
+       "contextId": "ecd7461f-d83b-4c1b-9313-e12fc3381596",
+       "taskId": "74d79ae9-c086-4946-8bbb-7f8e101700a9",
+       "role": "ROLE_AGENT",
+       "parts": [
+        {
+         "text": "Building"
+        }
+       ]
+      },
+      "timestamp": "2026-11-27T08:44:33.802085Z"
+     }
+    }
+   },
+   "kind": "status_update",
+   "state": "working",
+   "text": "Building",
+   "taskId": "74d79ae9-c086-4946-8bbb-7f8e101700a9",
+   "seq": 46
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769075130,
+   "team": "engineering",
+   "agent": "Tech Lead",
+   "state": "busy",
+   "note": "tech-plan",
+   "seq": 47
+  },
+  {
+   "type": "cost",
+   "run": "20261127-141423-af94",
+   "ts": 1795769075866,
+   "team": "engineering",
+   "agent": "Tech Lead",
+   "mode": "mock",
+   "model": "mock",
+   "tokensIn": 175,
+   "tokensOut": 49,
+   "usd": 0.0,
+   "estHaikuUsd": 4.2000000000000004e-05,
+   "seq": 48
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769075866,
+   "team": "engineering",
+   "agent": "Tech Lead",
+   "state": "idle",
+   "note": "Plan: CSS custom properties for theme tokens; a ThemeProvider reads the saved preference;",
+   "seq": 49
+  },
+  {
+   "type": "internal.msg",
+   "run": "20261127-141423-af94",
+   "ts": 1795769075866,
+   "team": "engineering",
+   "frm": "Tech Lead",
+   "to": "Frontend Dev, Backend Dev",
+   "text": "Plan: CSS custom properties for theme tokens; a ThemeProvider reads the saved preference;\npersist to localStorage plus the user profile API. Blocker: the spec leaves the OS-default behaviour open.",
+   "via": "CrewAI flow state",
+   "seq": 50
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769075867,
+   "team": "engineering",
+   "agent": "Frontend Dev",
+   "state": "busy",
+   "note": "frontend-impl",
+   "seq": 51
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769075868,
+   "team": "engineering",
+   "agent": "Backend Dev",
+   "state": "busy",
+   "note": "backend-impl",
+   "seq": 52
+  },
+  {
+   "type": "cost",
+   "run": "20261127-141423-af94",
+   "ts": 1795769076948,
+   "team": "engineering",
+   "agent": "Backend Dev",
+   "mode": "mock",
+   "model": "mock",
+   "tokensIn": 127,
+   "tokensOut": 21,
+   "usd": 0.0,
+   "estHaikuUsd": 2.32e-05,
+   "seq": 53
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769076948,
+   "team": "engineering",
+   "agent": "Backend Dev",
+   "state": "idle",
+   "note": "PATCH /api/me/preferences {theme}; column users.theme ENUM('system','light','dark').",
+   "seq": 54
+  },
+  {
+   "type": "internal.msg",
+   "run": "20261127-141423-af94",
+   "ts": 1795769076948,
+   "team": "engineering",
+   "frm": "Backend Dev",
+   "to": "Eng Manager",
+   "text": "PATCH /api/me/preferences {theme}; column users.theme ENUM('system','light','dark').",
+   "via": "CrewAI flow state",
+   "seq": 55
+  },
+  {
+   "type": "cost",
+   "run": "20261127-141423-af94",
+   "ts": 1795769077054,
+   "team": "engineering",
+   "agent": "Frontend Dev",
+   "mode": "mock",
+   "model": "mock",
+   "tokensIn": 127,
+   "tokensOut": 22,
+   "usd": 0.0,
+   "estHaikuUsd": 2.37e-05,
+   "seq": 56
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769077054,
+   "team": "engineering",
+   "agent": "Frontend Dev",
+   "state": "idle",
+   "note": "ThemeProvider + useTheme hook; tokens in :root and [data-theme=dark]; toggle in Settings.",
+   "seq": 57
+  },
+  {
+   "type": "internal.msg",
+   "run": "20261127-141423-af94",
+   "ts": 1795769077054,
+   "team": "engineering",
+   "frm": "Frontend Dev",
+   "to": "Eng Manager",
+   "text": "ThemeProvider + useTheme hook; tokens in :root and [data-theme=dark]; toggle in Settings.",
+   "via": "CrewAI flow state",
+   "seq": 58
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769077054,
+   "team": "engineering",
+   "agent": "Eng Manager",
+   "state": "busy",
+   "note": "integrate",
+   "seq": 59
+  },
+  {
+   "type": "cost",
+   "run": "20261127-141423-af94",
+   "ts": 1795769077963,
+   "team": "engineering",
+   "agent": "Eng Manager",
+   "mode": "mock",
+   "model": "mock",
+   "tokensIn": 124,
+   "tokensOut": 318,
+   "usd": 0.0,
+   "estHaikuUsd": 0.0001714,
+   "seq": 60
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769077963,
+   "team": "engineering",
+   "agent": "Eng Manager",
+   "state": "idle",
+   "note": "diff --git a/src/theme/ThemeProvider.tsx b/src/theme/ThemeProvider.tsx",
+   "seq": 61
+  },
+  {
+   "type": "a2a.event",
+   "run": "20261127-141423-af94",
+   "ts": 1795769077989,
+   "team": "engineering",
+   "frm": "engineering",
+   "to": "product",
+   "payload": {
+    "artifactUpdate": {
+     "taskId": "74d79ae9-c086-4946-8bbb-7f8e101700a9",
+     "contextId": "ecd7461f-d83b-4c1b-9313-e12fc3381596",
+     "artifact": {
+      "artifactId": "0d3a237b-9bb3-4293-9f5d-adf0258bb7a1",
+      "name": "change.diff",
+      "parts": [
+       {
+        "text": "diff --git a/src/theme/ThemeProvider.tsx b/src/theme/ThemeProvider.tsx\nnew file mode 100644\n+export type Theme = 'system' | 'light' | 'dark';\n+\n+export function ThemeProvider({ children }: { children: React.ReactNode }) {\n+  const [theme, setTheme] = useState<Theme>(() => readSavedTheme() ?? 'system');\n+  const resolved = useResolvedTheme(theme); // follows prefers-color-scheme for 'system'\n+  useEffect(() => {\n+    document.documentElement.dataset.theme = resolved;\n+    saveTheme(theme); // localStorage + PATCH /api/me/preferences\n+  }, [theme, resolved]);\n+  return <ThemeContext.Provider value={{ theme, setTheme }}>{children}</ThemeContext.Provider>;\n+}\ndiff --git a/src/styles/tokens.css b/src/styles/tokens.css\n+:root { --bg: #ffffff; --text: #111827; --text-muted: #4b5563; }\n+[data-theme='dark'] { --bg: #0b1020; --text: #e5e7eb; --text-muted: #9ca3af; }\ndiff --git a/src/settings/Appearance.tsx b/src/settings/Appearance.tsx\n+<SegmentedControl label=\"Theme\" options={['System', 'Light', 'Dark']} value={theme} onChange={setTheme} />\ndiff --git a/api/preferences.py b/api/preferences.py\n+@router.patch(\"/me/preferences\")\n+async def update_preferences(body: Preferences, user=Depends(current_user)):\n+    user.theme = body.theme  # 'system' | 'light' | 'dark'\n",
+        "mediaType": "text/x-diff"
+       }
+      ]
+     }
+    }
+   },
+   "kind": "artifact_update",
+   "artifact": {
+    "name": "change.diff",
+    "text": "diff --git a/src/theme/ThemeProvider.tsx b/src/theme/ThemeProvider.tsx\nnew file mode 100644\n+export type Theme = 'system' | 'light' | 'dark';\n+\n+export function ThemeProvider({ children }: { children: React.ReactNode }) {\n+  const [theme, setTheme] = useState<Theme>(() => readSavedTheme() ?? 'system');\n+  const resolved = useResolvedTheme(theme); // follows prefers-color-scheme for 'system'\n+  useEffect(() => {\n+    document.documentElement.dataset.theme = resolved;\n+    saveTheme(theme); // localStorage + PATCH /api/me/preferences\n+  }, [theme, resolved]);\n+  return <ThemeContext.Provider value={{ theme, setTheme }}>{children}</ThemeContext.Provider>;\n+}\ndiff --git a/src/styles/tokens.css b/src/styles/tokens.css\n+:root { --bg: #ffffff; --text: #111827; --text-muted: #4b5563; }\n+[data-theme='dark'] { --bg: #0b1020; --text: #e5e7eb; --text-muted: #9ca3af; }\ndiff --git a/src/settings/Appearance.tsx b/src/settings/Appearance.tsx\n+<SegmentedControl label=\"Theme\" options={['System', 'Light', 'Dark']} value={theme} onChange={setTheme} />\ndiff --git a/api/preferences.py b/api/preferences.py\n+@router.patch(\"/me/preferences\")\n+async def update_preferences(body: Preferences, user=Depends(current_user)):\n+    user.theme = body.theme  # 'system' | 'light' | 'dark'\n",
+    "data": null
+   },
+   "taskId": "74d79ae9-c086-4946-8bbb-7f8e101700a9",
+   "seq": 62
+  },
+  {
+   "type": "a2a.discover",
+   "run": "20261127-141423-af94",
+   "ts": 1795769078019,
+   "team": "engineering",
+   "frm": "engineering",
+   "to": "qa",
+   "skill": "test-build",
+   "card": {
+    "name": "QA Team",
+    "description": "QA team led by the QA Lead. Internally a LlamaIndex Workflows system (UI Tester, API Tester, A11y Tester). Exposed to other teams only through A2A.",
+    "supportedInterfaces": [
+     {
+      "url": "http://127.0.0.1:8703/",
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "1.0"
+     }
+    ],
+    "provider": {
+     "url": "http://localhost",
+     "organization": "A2A Constellation demo"
+    },
+    "version": "1.0.0",
+    "capabilities": {
+     "streaming": true
+    },
+    "defaultInputModes": [
+     "text/plain",
+     "application/json"
+    ],
+    "defaultOutputModes": [
+     "text/plain",
+     "application/json"
+    ],
+    "skills": [
+     {
+      "id": "test-build",
+      "name": "Test a build",
+      "description": "Runs UI, API and accessibility suites in parallel and returns a verdict with defects.",
+      "tags": [
+       "qa",
+       "testing",
+       "a11y"
+      ],
+      "examples": [
+       "Please test this build"
+      ]
+     }
+    ]
+   },
+   "seq": 63
+  },
+  {
+   "type": "a2a.request",
+   "run": "20261127-141423-af94",
+   "ts": 1795769078019,
+   "team": "engineering",
+   "frm": "engineering",
+   "to": "qa",
+   "method": "SendStreamingMessage",
+   "label": "Test build \u00b7 round 1",
+   "text": "Please test this build (round 1).\n\ndiff --git a/src/theme/ThemeProvider.tsx b/src/theme/ThemeProvider.tsx\nnew file mode 100644\n+export type Theme = 'system' | 'light' | 'dark';\n+\n+export function ThemeProvider({ children }: { children: React.ReactNode }) {\n+  const [theme, setTheme] = useState<Theme>(() => readSavedTheme() ?? 'system');\n+  const resolved = useResolvedTheme(theme); // follows prefers-color-scheme for 'system'\n+  useEffect(() => {\n+    document.documentElement.dataset.theme = resolved;\n+    saveTheme(theme); // localStorage + PATCH /api/me/preferences\n+  }, [theme, resolved]);\n+",
+   "taskId": null,
+   "payload": {
+    "jsonrpc": "2.0",
+    "method": "SendStreamingMessage",
+    "params": {
+     "message": {
+      "messageId": "c98a3d13-807a-4b96-9c1e-b87547cf3194",
+      "role": "ROLE_USER",
+      "parts": [
+       {
+        "text": "Please test this build (round 1).\n\ndiff --git a/src/theme/ThemeProvider.tsx b/src/theme/ThemeProvider.tsx\nnew file mode 100644\n+export type Theme = 'system' | 'light' | 'dark';\n+\n+export function ThemeProvider({ children }: { children: React.ReactNode }) {\n+  const [theme, setTheme] = useState<Theme>(() => readSavedTheme() ?? 'system');\n+  const resolved = useResolvedTheme(theme); // follows prefers-color-scheme for 'system'\n+  useEffect(() => {\n+    document.documentElement.dataset.theme = resolved;\n+    saveTheme(theme); // localStorage + PATCH /api/me/preferences\n+  }, [theme, resolved]);\n+  return <ThemeContext.Provider value={{ theme, setTheme }}>{children}</ThemeContext.Provider>;\n+}\ndiff --git a/src/styles/tokens.css b/src/styles/tokens.css\n+:root { --bg: #ffffff; --text: #111827; --text-muted: #4b5563; }\n+[data-theme='dark'] { --bg: #0b1020; --text: #e5e7eb; --text-muted: #9ca3af; }\ndiff --git a/src/settings/Appearance.tsx b/src/settings/Appearance.tsx\n+<SegmentedControl label=\"Theme\" options={['System', 'Light', 'Dark']} value={theme} onChange={setTheme} />\ndiff --git a/api/preferences.py b/api/preferences.py\n+@router.patch(\"/me/preferences\")\n+async def update_preferences(body: Preferences, user=Depends(current_user)):\n+    user.theme = body.theme  # 'system' | 'light' | 'dark'\n"
+       }
+      ],
+      "metadata": {
+       "demo": {
+        "brain": "mock",
+        "qaFailOnce": true,
+        "askHuman": true
+       },
+       "attempt": 1.0,
+       "request": "Add a dark-mode toggle to our app",
+       "run": "20261127-141423-af94"
+      }
+     }
+    }
+   },
+   "seq": 64
+  },
+  {
+   "type": "a2a.event",
+   "run": "20261127-141423-af94",
+   "ts": 1795769078035,
+   "team": "engineering",
+   "frm": "engineering",
+   "to": "product",
+   "payload": {
+    "statusUpdate": {
+     "taskId": "74d79ae9-c086-4946-8bbb-7f8e101700a9",
+     "contextId": "ecd7461f-d83b-4c1b-9313-e12fc3381596",
+     "status": {
+      "state": "TASK_STATE_WORKING",
+      "message": {
+       "messageId": "004f8cbd-519d-4212-a8ec-cc043f8eff56",
+       "contextId": "ecd7461f-d83b-4c1b-9313-e12fc3381596",
+       "taskId": "74d79ae9-c086-4946-8bbb-7f8e101700a9",
+       "role": "ROLE_AGENT",
+       "parts": [
+        {
+         "text": "QA round 1"
+        }
+       ]
+      },
+      "timestamp": "2026-11-27T08:44:38.019647Z"
+     }
+    }
+   },
+   "kind": "status_update",
+   "state": "working",
+   "text": "QA round 1",
+   "taskId": "74d79ae9-c086-4946-8bbb-7f8e101700a9",
+   "seq": 65
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769078073,
+   "team": "qa",
+   "agent": "QA Lead",
+   "state": "busy",
+   "note": "test-plan",
+   "seq": 66
+  },
+  {
+   "type": "a2a.event",
+   "run": "20261127-141423-af94",
+   "ts": 1795769078141,
+   "team": "qa",
+   "frm": "qa",
+   "to": "engineering",
+   "payload": {
+    "task": {
+     "id": "65122a5f-7926-4ae5-8476-b855e864323e",
+     "contextId": "e97ce0a7-6cff-406f-894b-350fa82768e6",
+     "status": {
+      "state": "TASK_STATE_SUBMITTED"
+     }
+    }
+   },
+   "kind": "task",
+   "state": "submitted",
+   "taskId": "65122a5f-7926-4ae5-8476-b855e864323e",
+   "seq": 67
+  },
+  {
+   "type": "a2a.event",
+   "run": "20261127-141423-af94",
+   "ts": 1795769078144,
+   "team": "qa",
+   "frm": "qa",
+   "to": "engineering",
+   "payload": {
+    "statusUpdate": {
+     "taskId": "65122a5f-7926-4ae5-8476-b855e864323e",
+     "contextId": "e97ce0a7-6cff-406f-894b-350fa82768e6",
+     "status": {
+      "state": "TASK_STATE_WORKING",
+      "message": {
+       "messageId": "706a7f55-9110-4140-b7a0-9414802d1f6b",
+       "contextId": "e97ce0a7-6cff-406f-894b-350fa82768e6",
+       "taskId": "65122a5f-7926-4ae5-8476-b855e864323e",
+       "role": "ROLE_AGENT",
+       "parts": [
+        {
+         "text": "QA round 1: running suites in parallel"
+        }
+       ]
+      },
+      "timestamp": "2026-11-27T08:44:38.043861Z"
+     }
+    }
+   },
+   "kind": "status_update",
+   "state": "working",
+   "text": "QA round 1: running suites in parallel",
+   "taskId": "65122a5f-7926-4ae5-8476-b855e864323e",
+   "seq": 68
+  },
+  {
+   "type": "cost",
+   "run": "20261127-141423-af94",
+   "ts": 1795769078982,
+   "team": "qa",
+   "agent": "QA Lead",
+   "mode": "mock",
+   "model": "mock",
+   "tokensIn": 399,
+   "tokensOut": 28,
+   "usd": 0.0,
+   "estHaikuUsd": 5.39e-05,
+   "seq": 69
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769078982,
+   "team": "qa",
+   "agent": "QA Lead",
+   "state": "idle",
+   "note": "Test plan for dark-mode toggle: UI snapshots (both states), API contract, accessibility au",
+   "seq": 70
+  },
+  {
+   "type": "internal.msg",
+   "run": "20261127-141423-af94",
+   "ts": 1795769078982,
+   "team": "qa",
+   "frm": "QA Lead",
+   "to": "UI Tester",
+   "text": "RunSuite(task='ui-tests')",
+   "via": "LlamaIndex event",
+   "seq": 71
+  },
+  {
+   "type": "internal.msg",
+   "run": "20261127-141423-af94",
+   "ts": 1795769078984,
+   "team": "qa",
+   "frm": "QA Lead",
+   "to": "API Tester",
+   "text": "RunSuite(task='api-tests')",
+   "via": "LlamaIndex event",
+   "seq": 72
+  },
+  {
+   "type": "internal.msg",
+   "run": "20261127-141423-af94",
+   "ts": 1795769078984,
+   "team": "qa",
+   "frm": "QA Lead",
+   "to": "A11y Tester",
+   "text": "RunSuite(task='a11y-tests')",
+   "via": "LlamaIndex event",
+   "seq": 73
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769078988,
+   "team": "qa",
+   "agent": "UI Tester",
+   "state": "busy",
+   "note": "ui-tests",
+   "seq": 74
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769078989,
+   "team": "qa",
+   "agent": "API Tester",
+   "state": "busy",
+   "note": "api-tests",
+   "seq": 75
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769078989,
+   "team": "qa",
+   "agent": "A11y Tester",
+   "state": "busy",
+   "note": "a11y-tests",
+   "seq": 76
+  },
+  {
+   "type": "cost",
+   "run": "20261127-141423-af94",
+   "ts": 1795769080078,
+   "team": "qa",
+   "agent": "UI Tester",
+   "mode": "mock",
+   "model": "mock",
+   "tokensIn": 104,
+   "tokensOut": 21,
+   "usd": 0.0,
+   "estHaikuUsd": 2.09e-05,
+   "seq": 77
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769080078,
+   "team": "qa",
+   "agent": "UI Tester",
+   "state": "idle",
+   "note": "FAIL 1/14: Dashboard chart axis labels #333 on #0b1020 = 1.9:1 contrast (needs 4.5:1).",
+   "seq": 78
+  },
+  {
+   "type": "internal.msg",
+   "run": "20261127-141423-af94",
+   "ts": 1795769080078,
+   "team": "qa",
+   "frm": "UI Tester",
+   "to": "QA Lead",
+   "text": "FAIL 1/14: Dashboard chart axis labels #333 on #0b1020 = 1.9:1 contrast (needs 4.5:1).",
+   "via": "LlamaIndex event",
+   "seq": 79
+  },
+  {
+   "type": "cost",
+   "run": "20261127-141423-af94",
+   "ts": 1795769080127,
+   "team": "qa",
+   "agent": "API Tester",
+   "mode": "mock",
+   "model": "mock",
+   "tokensIn": 105,
+   "tokensOut": 18,
+   "usd": 0.0,
+   "estHaikuUsd": 1.95e-05,
+   "seq": 80
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769080127,
+   "team": "qa",
+   "agent": "API Tester",
+   "state": "idle",
+   "note": "PASS 6/6: PATCH /api/me/preferences validates enum, persists, returns 200.",
+   "seq": 81
+  },
+  {
+   "type": "internal.msg",
+   "run": "20261127-141423-af94",
+   "ts": 1795769080127,
+   "team": "qa",
+   "frm": "API Tester",
+   "to": "QA Lead",
+   "text": "PASS 6/6: PATCH /api/me/preferences validates enum, persists, returns 200.",
+   "via": "LlamaIndex event",
+   "seq": 82
+  },
+  {
+   "type": "cost",
+   "run": "20261127-141423-af94",
+   "ts": 1795769080344,
+   "team": "qa",
+   "agent": "A11y Tester",
+   "mode": "mock",
+   "model": "mock",
+   "tokensIn": 105,
+   "tokensOut": 17,
+   "usd": 0.0,
+   "estHaikuUsd": 1.9e-05,
+   "seq": 83
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769080344,
+   "team": "qa",
+   "agent": "A11y Tester",
+   "state": "idle",
+   "note": "WARN: contrast issue traced to chart component (same as UI finding).",
+   "seq": 84
+  },
+  {
+   "type": "internal.msg",
+   "run": "20261127-141423-af94",
+   "ts": 1795769080344,
+   "team": "qa",
+   "frm": "A11y Tester",
+   "to": "QA Lead",
+   "text": "WARN: contrast issue traced to chart component (same as UI finding).",
+   "via": "LlamaIndex event",
+   "seq": 85
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769080347,
+   "team": "qa",
+   "agent": "QA Lead",
+   "state": "busy",
+   "note": "verdict",
+   "seq": 86
+  },
+  {
+   "type": "cost",
+   "run": "20261127-141423-af94",
+   "ts": 1795769081423,
+   "team": "qa",
+   "agent": "QA Lead",
+   "mode": "mock",
+   "model": "mock",
+   "tokensIn": 73,
+   "tokensOut": 22,
+   "usd": 0.0,
+   "estHaikuUsd": 1.83e-05,
+   "seq": 87
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769081423,
+   "team": "qa",
+   "agent": "QA Lead",
+   "state": "idle",
+   "note": "Verdict: FAIL. 1 blocking defect. Bug report attached; send a fix and re-request testing.",
+   "seq": 88
+  },
+  {
+   "type": "a2a.event",
+   "run": "20261127-141423-af94",
+   "ts": 1795769081433,
+   "team": "qa",
+   "frm": "qa",
+   "to": "engineering",
+   "payload": {
+    "artifactUpdate": {
+     "taskId": "65122a5f-7926-4ae5-8476-b855e864323e",
+     "contextId": "e97ce0a7-6cff-406f-894b-350fa82768e6",
+     "artifact": {
+      "artifactId": "9b6a0e76-75da-4b09-987f-b5a5121abee3",
+      "name": "test-report.json",
+      "parts": [
+       {
+        "text": "Verdict: FAIL. 1 blocking defect. Bug report attached; send a fix and re-request testing.\n\n- UI Tester: FAIL 1/14: Dashboard chart axis labels #333 on #0b1020 = 1.9:1 contrast (needs 4.5:1).\n- API Tester: PASS 6/6: PATCH /api/me/preferences validates enum, persists, returns 200.\n- A11y Tester: WARN: contrast issue traced to chart component (same as UI finding).",
+        "mediaType": "application/json"
+       },
+       {
+        "data": {
+         "round": 1.0,
+         "suites": {
+          "A11y Tester": "WARN: contrast issue traced to chart component (same as UI finding).",
+          "API Tester": "PASS 6/6: PATCH /api/me/preferences validates enum, persists, returns 200.",
+          "UI Tester": "FAIL 1/14: Dashboard chart axis labels #333 on #0b1020 = 1.9:1 contrast (needs 4.5:1)."
+         },
+         "defects": [
+          "FAIL 1/14: Dashboard chart axis labels #333 on #0b1020 = 1.9:1 contrast (needs 4.5:1)."
+         ],
+         "verdict": "fail"
+        },
+        "mediaType": "application/json"
+       }
+      ]
+     }
+    }
+   },
+   "kind": "artifact_update",
+   "artifact": {
+    "name": "test-report.json",
+    "text": "Verdict: FAIL. 1 blocking defect. Bug report attached; send a fix and re-request testing.\n\n- UI Tester: FAIL 1/14: Dashboard chart axis labels #333 on #0b1020 = 1.9:1 contrast (needs 4.5:1).\n- API Tester: PASS 6/6: PATCH /api/me/preferences validates enum, persists, returns 200.\n- A11y Tester: WARN: contrast issue traced to chart component (same as UI finding).",
+    "data": {
+     "round": 1.0,
+     "suites": {
+      "A11y Tester": "WARN: contrast issue traced to chart component (same as UI finding).",
+      "API Tester": "PASS 6/6: PATCH /api/me/preferences validates enum, persists, returns 200.",
+      "UI Tester": "FAIL 1/14: Dashboard chart axis labels #333 on #0b1020 = 1.9:1 contrast (needs 4.5:1)."
+     },
+     "defects": [
+      "FAIL 1/14: Dashboard chart axis labels #333 on #0b1020 = 1.9:1 contrast (needs 4.5:1)."
+     ],
+     "verdict": "fail"
+    }
+   },
+   "taskId": "65122a5f-7926-4ae5-8476-b855e864323e",
+   "seq": 89
+  },
+  {
+   "type": "a2a.event",
+   "run": "20261127-141423-af94",
+   "ts": 1795769081435,
+   "team": "qa",
+   "frm": "qa",
+   "to": "engineering",
+   "payload": {
+    "statusUpdate": {
+     "taskId": "65122a5f-7926-4ae5-8476-b855e864323e",
+     "contextId": "e97ce0a7-6cff-406f-894b-350fa82768e6",
+     "status": {
+      "state": "TASK_STATE_COMPLETED",
+      "message": {
+       "messageId": "7ea9ef09-6d2a-4bd2-aa80-5775065f2810",
+       "contextId": "e97ce0a7-6cff-406f-894b-350fa82768e6",
+       "taskId": "65122a5f-7926-4ae5-8476-b855e864323e",
+       "role": "ROLE_AGENT",
+       "parts": [
+        {
+         "text": "Verdict: FAIL. 1 blocking defect. Bug report attached; send a fix and re-request testing."
+        }
+       ]
+      },
+      "timestamp": "2026-11-27T08:44:41.429150Z"
+     }
+    }
+   },
+   "kind": "status_update",
+   "state": "completed",
+   "text": "Verdict: FAIL. 1 blocking defect. Bug report attached; send a fix and re-request testing.",
+   "taskId": "65122a5f-7926-4ae5-8476-b855e864323e",
+   "seq": 90
+  },
+  {
+   "type": "internal.msg",
+   "run": "20261127-141423-af94",
+   "ts": 1795769081441,
+   "team": "engineering",
+   "frm": "Eng Manager",
+   "to": "Frontend Dev",
+   "text": "FAIL 1/14: Dashboard chart axis labels #333 on #0b1020 = 1.9:1 contrast (needs 4.5:1).",
+   "via": "CrewAI flow state",
+   "seq": 91
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769081441,
+   "team": "engineering",
+   "agent": "Frontend Dev",
+   "state": "busy",
+   "note": "fix-bug",
+   "seq": 92
+  },
+  {
+   "type": "cost",
+   "run": "20261127-141423-af94",
+   "ts": 1795769082405,
+   "team": "engineering",
+   "agent": "Frontend Dev",
+   "mode": "mock",
+   "model": "mock",
+   "tokensIn": 97,
+   "tokensOut": 23,
+   "usd": 0.0,
+   "estHaikuUsd": 2.12e-05,
+   "seq": 93
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769082405,
+   "team": "engineering",
+   "agent": "Frontend Dev",
+   "state": "idle",
+   "note": "Fix: chart axis labels used a hard-coded #333; switched to var(--text-muted). Re-ran snaps",
+   "seq": 94
+  },
+  {
+   "type": "internal.msg",
+   "run": "20261127-141423-af94",
+   "ts": 1795769082408,
+   "team": "engineering",
+   "frm": "Frontend Dev",
+   "to": "Tech Lead",
+   "text": "Fix: chart axis labels used a hard-coded #333; switched to var(--text-muted). Re-ran snapshots.",
+   "via": "CrewAI flow state",
+   "seq": 95
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769082408,
+   "team": "engineering",
+   "agent": "Tech Lead",
+   "state": "busy",
+   "note": "review-fix",
+   "seq": 96
+  },
+  {
+   "type": "cost",
+   "run": "20261127-141423-af94",
+   "ts": 1795769083681,
+   "team": "engineering",
+   "agent": "Tech Lead",
+   "mode": "mock",
+   "model": "mock",
+   "tokensIn": 123,
+   "tokensOut": 23,
+   "usd": 0.0,
+   "estHaikuUsd": 2.3800000000000003e-05,
+   "seq": 97
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769083681,
+   "team": "engineering",
+   "agent": "Tech Lead",
+   "state": "idle",
+   "note": "Approved: token swap removes the hard-coded colour; snapshot diff limited to the chart axi",
+   "seq": 98
+  },
+  {
+   "type": "internal.msg",
+   "run": "20261127-141423-af94",
+   "ts": 1795769083681,
+   "team": "engineering",
+   "frm": "Tech Lead",
+   "to": "Eng Manager",
+   "text": "Approved: token swap removes the hard-coded colour; snapshot diff limited to the chart axis.",
+   "via": "CrewAI flow state",
+   "seq": 99
+  },
+  {
+   "type": "a2a.request",
+   "run": "20261127-141423-af94",
+   "ts": 1795769083687,
+   "team": "engineering",
+   "frm": "engineering",
+   "to": "qa",
+   "method": "SendStreamingMessage",
+   "label": "Test build \u00b7 round 2",
+   "text": "Please test this build (round 2).\n- fixed: Fix: chart axis labels used a hard-coded #333; switched to var(--text-muted). Re-ran snapshots.\n\ndiff --git a/src/theme/ThemeProvider.tsx b/src/theme/ThemeProvider.tsx\nnew file mode 100644\n+export type Theme = 'system' | 'light' | 'dark';\n+\n+export function ThemeProvider({ children }: { children: React.ReactNode }) {\n+  const [theme, setTheme] = useState<Theme>(() => readSavedTheme() ?? 'system');\n+  const resolved = useResolvedTheme(theme); // follows prefers-color-scheme for 'system'\n+  useEffect(() => {\n+    document.documentElement.dataset.theme =",
+   "taskId": null,
+   "payload": {
+    "jsonrpc": "2.0",
+    "method": "SendStreamingMessage",
+    "params": {
+     "message": {
+      "messageId": "aa09527c-4246-4603-8ad9-524478976341",
+      "role": "ROLE_USER",
+      "parts": [
+       {
+        "text": "Please test this build (round 2).\n- fixed: Fix: chart axis labels used a hard-coded #333; switched to var(--text-muted). Re-ran snapshots.\n\ndiff --git a/src/theme/ThemeProvider.tsx b/src/theme/ThemeProvider.tsx\nnew file mode 100644\n+export type Theme = 'system' | 'light' | 'dark';\n+\n+export function ThemeProvider({ children }: { children: React.ReactNode }) {\n+  const [theme, setTheme] = useState<Theme>(() => readSavedTheme() ?? 'system');\n+  const resolved = useResolvedTheme(theme); // follows prefers-color-scheme for 'system'\n+  useEffect(() => {\n+    document.documentElement.dataset.theme = resolved;\n+    saveTheme(theme); // localStorage + PATCH /api/me/preferences\n+  }, [theme, resolved]);\n+  return <ThemeContext.Provider value={{ theme, setTheme }}>{children}</ThemeContext.Provider>;\n+}\ndiff --git a/src/styles/tokens.css b/src/styles/tokens.css\n+:root { --bg: #ffffff; --text: #111827; --text-muted: #4b5563; }\n+[data-theme='dark'] { --bg: #0b1020; --text: #e5e7eb; --text-muted: #9ca3af; }\ndiff --git a/src/settings/Appearance.tsx b/src/settings/Appearance.tsx\n+<SegmentedControl label=\"Theme\" options={['System', 'Light', 'Dark']} value={theme} onChange={setTheme} />\ndiff --git a/api/preferences.py b/api/preferences.py\n+@router.patch(\"/me/preferences\")\n+async def update_preferences(body: Preferences, user=Depends(current_user)):\n+    user.theme = body.theme  # 'system' | 'light' | 'dark'\n"
+       }
+      ],
+      "metadata": {
+       "demo": {
+        "brain": "mock",
+        "qaFailOnce": true,
+        "askHuman": true
+       },
+       "attempt": 2.0,
+       "request": "Add a dark-mode toggle to our app",
+       "run": "20261127-141423-af94"
+      }
+     }
+    }
+   },
+   "seq": 100
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769083716,
+   "team": "qa",
+   "agent": "QA Lead",
+   "state": "busy",
+   "note": "test-plan",
+   "seq": 101
+  },
+  {
+   "type": "a2a.event",
+   "run": "20261127-141423-af94",
+   "ts": 1795769083718,
+   "team": "qa",
+   "frm": "qa",
+   "to": "engineering",
+   "payload": {
+    "task": {
+     "id": "7ac74b4f-8e87-4ffa-ba3d-3e005b55d555",
+     "contextId": "2dd4f5a2-bd18-44ee-827a-985d49ddf62c",
+     "status": {
+      "state": "TASK_STATE_SUBMITTED"
+     }
+    }
+   },
+   "kind": "task",
+   "state": "submitted",
+   "taskId": "7ac74b4f-8e87-4ffa-ba3d-3e005b55d555",
+   "seq": 102
+  },
+  {
+   "type": "a2a.event",
+   "run": "20261127-141423-af94",
+   "ts": 1795769083713,
+   "team": "engineering",
+   "frm": "engineering",
+   "to": "product",
+   "payload": {
+    "statusUpdate": {
+     "taskId": "74d79ae9-c086-4946-8bbb-7f8e101700a9",
+     "contextId": "ecd7461f-d83b-4c1b-9313-e12fc3381596",
+     "status": {
+      "state": "TASK_STATE_WORKING",
+      "message": {
+       "messageId": "596c07fe-b73d-4bf9-814c-074044f8cfd8",
+       "contextId": "ecd7461f-d83b-4c1b-9313-e12fc3381596",
+       "taskId": "74d79ae9-c086-4946-8bbb-7f8e101700a9",
+       "role": "ROLE_AGENT",
+       "parts": [
+        {
+         "text": "QA round 2"
+        }
+       ]
+      },
+      "timestamp": "2026-11-27T08:44:43.686118Z"
+     }
+    }
+   },
+   "kind": "status_update",
+   "state": "working",
+   "text": "QA round 2",
+   "taskId": "74d79ae9-c086-4946-8bbb-7f8e101700a9",
+   "seq": 103
+  },
+  {
+   "type": "a2a.event",
+   "run": "20261127-141423-af94",
+   "ts": 1795769083718,
+   "team": "qa",
+   "frm": "qa",
+   "to": "engineering",
+   "payload": {
+    "statusUpdate": {
+     "taskId": "7ac74b4f-8e87-4ffa-ba3d-3e005b55d555",
+     "contextId": "2dd4f5a2-bd18-44ee-827a-985d49ddf62c",
+     "status": {
+      "state": "TASK_STATE_WORKING",
+      "message": {
+       "messageId": "b638ec78-9fed-4a32-813a-c165046bec29",
+       "contextId": "2dd4f5a2-bd18-44ee-827a-985d49ddf62c",
+       "taskId": "7ac74b4f-8e87-4ffa-ba3d-3e005b55d555",
+       "role": "ROLE_AGENT",
+       "parts": [
+        {
+         "text": "QA round 2: running suites in parallel"
+        }
+       ]
+      },
+      "timestamp": "2026-11-27T08:44:43.714014Z"
+     }
+    }
+   },
+   "kind": "status_update",
+   "state": "working",
+   "text": "QA round 2: running suites in parallel",
+   "taskId": "7ac74b4f-8e87-4ffa-ba3d-3e005b55d555",
+   "seq": 104
+  },
+  {
+   "type": "cost",
+   "run": "20261127-141423-af94",
+   "ts": 1795769084793,
+   "team": "qa",
+   "agent": "QA Lead",
+   "mode": "mock",
+   "model": "mock",
+   "tokensIn": 425,
+   "tokensOut": 28,
+   "usd": 0.0,
+   "estHaikuUsd": 5.6500000000000005e-05,
+   "seq": 105
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769084793,
+   "team": "qa",
+   "agent": "QA Lead",
+   "state": "idle",
+   "note": "Test plan for dark-mode toggle: UI snapshots (both states), API contract, accessibility au",
+   "seq": 106
+  },
+  {
+   "type": "internal.msg",
+   "run": "20261127-141423-af94",
+   "ts": 1795769084793,
+   "team": "qa",
+   "frm": "QA Lead",
+   "to": "UI Tester",
+   "text": "RunSuite(task='ui-tests')",
+   "via": "LlamaIndex event",
+   "seq": 107
+  },
+  {
+   "type": "internal.msg",
+   "run": "20261127-141423-af94",
+   "ts": 1795769084794,
+   "team": "qa",
+   "frm": "QA Lead",
+   "to": "API Tester",
+   "text": "RunSuite(task='api-tests')",
+   "via": "LlamaIndex event",
+   "seq": 108
+  },
+  {
+   "type": "internal.msg",
+   "run": "20261127-141423-af94",
+   "ts": 1795769084794,
+   "team": "qa",
+   "frm": "QA Lead",
+   "to": "A11y Tester",
+   "text": "RunSuite(task='a11y-tests')",
+   "via": "LlamaIndex event",
+   "seq": 109
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769084798,
+   "team": "qa",
+   "agent": "UI Tester",
+   "state": "busy",
+   "note": "ui-tests",
+   "seq": 110
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769084800,
+   "team": "qa",
+   "agent": "API Tester",
+   "state": "busy",
+   "note": "api-tests",
+   "seq": 111
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769084801,
+   "team": "qa",
+   "agent": "A11y Tester",
+   "state": "busy",
+   "note": "a11y-tests",
+   "seq": 112
+  },
+  {
+   "type": "cost",
+   "run": "20261127-141423-af94",
+   "ts": 1795769085541,
+   "team": "qa",
+   "agent": "API Tester",
+   "mode": "mock",
+   "model": "mock",
+   "tokensIn": 103,
+   "tokensOut": 18,
+   "usd": 0.0,
+   "estHaikuUsd": 1.93e-05,
+   "seq": 113
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769085541,
+   "team": "qa",
+   "agent": "API Tester",
+   "state": "idle",
+   "note": "PASS 6/6: PATCH /api/me/preferences validates enum, persists, returns 200.",
+   "seq": 114
+  },
+  {
+   "type": "internal.msg",
+   "run": "20261127-141423-af94",
+   "ts": 1795769085541,
+   "team": "qa",
+   "frm": "API Tester",
+   "to": "QA Lead",
+   "text": "PASS 6/6: PATCH /api/me/preferences validates enum, persists, returns 200.",
+   "via": "LlamaIndex event",
+   "seq": 115
+  },
+  {
+   "type": "cost",
+   "run": "20261127-141423-af94",
+   "ts": 1795769085583,
+   "team": "qa",
+   "agent": "A11y Tester",
+   "mode": "mock",
+   "model": "mock",
+   "tokensIn": 104,
+   "tokensOut": 22,
+   "usd": 0.0,
+   "estHaikuUsd": 2.14e-05,
+   "seq": 116
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769085583,
+   "team": "qa",
+   "agent": "A11y Tester",
+   "state": "idle",
+   "note": "PASS: axe-core 0 violations; keyboard toggle reachable; focus ring visible in both themes.",
+   "seq": 117
+  },
+  {
+   "type": "internal.msg",
+   "run": "20261127-141423-af94",
+   "ts": 1795769085583,
+   "team": "qa",
+   "frm": "A11y Tester",
+   "to": "QA Lead",
+   "text": "PASS: axe-core 0 violations; keyboard toggle reachable; focus ring visible in both themes.",
+   "via": "LlamaIndex event",
+   "seq": 118
+  },
+  {
+   "type": "cost",
+   "run": "20261127-141423-af94",
+   "ts": 1795769086005,
+   "team": "qa",
+   "agent": "UI Tester",
+   "mode": "mock",
+   "model": "mock",
+   "tokensIn": 103,
+   "tokensOut": 14,
+   "usd": 0.0,
+   "estHaikuUsd": 1.73e-05,
+   "seq": 119
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769086005,
+   "team": "qa",
+   "agent": "UI Tester",
+   "state": "idle",
+   "note": "PASS 14/14 UI snapshots (light + dark, desktop + mobile).",
+   "seq": 120
+  },
+  {
+   "type": "internal.msg",
+   "run": "20261127-141423-af94",
+   "ts": 1795769086005,
+   "team": "qa",
+   "frm": "UI Tester",
+   "to": "QA Lead",
+   "text": "PASS 14/14 UI snapshots (light + dark, desktop + mobile).",
+   "via": "LlamaIndex event",
+   "seq": 121
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769086009,
+   "team": "qa",
+   "agent": "QA Lead",
+   "state": "busy",
+   "note": "verdict",
+   "seq": 122
+  },
+  {
+   "type": "cost",
+   "run": "20261127-141423-af94",
+   "ts": 1795769087362,
+   "team": "qa",
+   "agent": "QA Lead",
+   "mode": "mock",
+   "model": "mock",
+   "tokensIn": 72,
+   "tokensOut": 15,
+   "usd": 0.0,
+   "estHaikuUsd": 1.47e-05,
+   "seq": 123
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769087362,
+   "team": "qa",
+   "agent": "QA Lead",
+   "state": "idle",
+   "note": "Verdict: PASS. All suites green. Build approved for release.",
+   "seq": 124
+  },
+  {
+   "type": "a2a.event",
+   "run": "20261127-141423-af94",
+   "ts": 1795769087367,
+   "team": "qa",
+   "frm": "qa",
+   "to": "engineering",
+   "payload": {
+    "artifactUpdate": {
+     "taskId": "7ac74b4f-8e87-4ffa-ba3d-3e005b55d555",
+     "contextId": "2dd4f5a2-bd18-44ee-827a-985d49ddf62c",
+     "artifact": {
+      "artifactId": "2325321b-639e-4818-a7fe-ff3d38ff754f",
+      "name": "test-report.json",
+      "parts": [
+       {
+        "text": "Verdict: PASS. All suites green. Build approved for release.\n\n- API Tester: PASS 6/6: PATCH /api/me/preferences validates enum, persists, returns 200.\n- A11y Tester: PASS: axe-core 0 violations; keyboard toggle reachable; focus ring visible in both themes.\n- UI Tester: PASS 14/14 UI snapshots (light + dark, desktop + mobile).",
+        "mediaType": "application/json"
+       },
+       {
+        "data": {
+         "round": 2.0,
+         "suites": {
+          "A11y Tester": "PASS: axe-core 0 violations; keyboard toggle reachable; focus ring visible in both themes.",
+          "API Tester": "PASS 6/6: PATCH /api/me/preferences validates enum, persists, returns 200.",
+          "UI Tester": "PASS 14/14 UI snapshots (light + dark, desktop + mobile)."
+         },
+         "defects": [],
+         "verdict": "pass"
+        },
+        "mediaType": "application/json"
+       }
+      ]
+     }
+    }
+   },
+   "kind": "artifact_update",
+   "artifact": {
+    "name": "test-report.json",
+    "text": "Verdict: PASS. All suites green. Build approved for release.\n\n- API Tester: PASS 6/6: PATCH /api/me/preferences validates enum, persists, returns 200.\n- A11y Tester: PASS: axe-core 0 violations; keyboard toggle reachable; focus ring visible in both themes.\n- UI Tester: PASS 14/14 UI snapshots (light + dark, desktop + mobile).",
+    "data": {
+     "round": 2.0,
+     "suites": {
+      "A11y Tester": "PASS: axe-core 0 violations; keyboard toggle reachable; focus ring visible in both themes.",
+      "API Tester": "PASS 6/6: PATCH /api/me/preferences validates enum, persists, returns 200.",
+      "UI Tester": "PASS 14/14 UI snapshots (light + dark, desktop + mobile)."
+     },
+     "defects": [],
+     "verdict": "pass"
+    }
+   },
+   "taskId": "7ac74b4f-8e87-4ffa-ba3d-3e005b55d555",
+   "seq": 125
+  },
+  {
+   "type": "a2a.event",
+   "run": "20261127-141423-af94",
+   "ts": 1795769087370,
+   "team": "qa",
+   "frm": "qa",
+   "to": "engineering",
+   "payload": {
+    "statusUpdate": {
+     "taskId": "7ac74b4f-8e87-4ffa-ba3d-3e005b55d555",
+     "contextId": "2dd4f5a2-bd18-44ee-827a-985d49ddf62c",
+     "status": {
+      "state": "TASK_STATE_COMPLETED",
+      "message": {
+       "messageId": "a644e7c6-e730-4200-8ca2-7c31f070e42e",
+       "contextId": "2dd4f5a2-bd18-44ee-827a-985d49ddf62c",
+       "taskId": "7ac74b4f-8e87-4ffa-ba3d-3e005b55d555",
+       "role": "ROLE_AGENT",
+       "parts": [
+        {
+         "text": "Verdict: PASS. All suites green. Build approved for release."
+        }
+       ]
+      },
+      "timestamp": "2026-11-27T08:44:47.364812Z"
+     }
+    }
+   },
+   "kind": "status_update",
+   "state": "completed",
+   "text": "Verdict: PASS. All suites green. Build approved for release.",
+   "taskId": "7ac74b4f-8e87-4ffa-ba3d-3e005b55d555",
+   "seq": 126
+  },
+  {
+   "type": "a2a.event",
+   "run": "20261127-141423-af94",
+   "ts": 1795769087402,
+   "team": "engineering",
+   "frm": "engineering",
+   "to": "product",
+   "payload": {
+    "artifactUpdate": {
+     "taskId": "74d79ae9-c086-4946-8bbb-7f8e101700a9",
+     "contextId": "ecd7461f-d83b-4c1b-9313-e12fc3381596",
+     "artifact": {
+      "artifactId": "3c941c52-3b8e-4932-9fa4-cfd17252b072",
+      "name": "test-report.json",
+      "parts": [
+       {
+        "text": "Verdict: PASS. All suites green. Build approved for release.\n\n- API Tester: PASS 6/6: PATCH /api/me/preferences validates enum, persists, returns 200.\n- A11y Tester: PASS: axe-core 0 violations; keyboard toggle reachable; focus ring visible in both themes.\n- UI Tester: PASS 14/14 UI snapshots (light + dark, desktop + mobile).",
+        "mediaType": "application/json"
+       },
+       {
+        "data": {
+         "suites": {
+          "A11y Tester": "PASS: axe-core 0 violations; keyboard toggle reachable; focus ring visible in both themes.",
+          "UI Tester": "PASS 14/14 UI snapshots (light + dark, desktop + mobile).",
+          "API Tester": "PASS 6/6: PATCH /api/me/preferences validates enum, persists, returns 200."
+         },
+         "verdict": "pass",
+         "round": 2.0,
+         "defects": []
+        },
+        "mediaType": "application/json"
+       }
+      ]
+     }
+    }
+   },
+   "kind": "artifact_update",
+   "artifact": {
+    "name": "test-report.json",
+    "text": "Verdict: PASS. All suites green. Build approved for release.\n\n- API Tester: PASS 6/6: PATCH /api/me/preferences validates enum, persists, returns 200.\n- A11y Tester: PASS: axe-core 0 violations; keyboard toggle reachable; focus ring visible in both themes.\n- UI Tester: PASS 14/14 UI snapshots (light + dark, desktop + mobile).",
+    "data": {
+     "suites": {
+      "A11y Tester": "PASS: axe-core 0 violations; keyboard toggle reachable; focus ring visible in both themes.",
+      "UI Tester": "PASS 14/14 UI snapshots (light + dark, desktop + mobile).",
+      "API Tester": "PASS 6/6: PATCH /api/me/preferences validates enum, persists, returns 200."
+     },
+     "verdict": "pass",
+     "round": 2.0,
+     "defects": []
+    }
+   },
+   "taskId": "74d79ae9-c086-4946-8bbb-7f8e101700a9",
+   "seq": 127
+  },
+  {
+   "type": "a2a.discover",
+   "run": "20261127-141423-af94",
+   "ts": 1795769087437,
+   "team": "engineering",
+   "frm": "engineering",
+   "to": "security",
+   "skill": "security-review",
+   "card": {
+    "name": "Security Team",
+    "description": "Security team led by the Security Lead. Internally a Plain Python (no framework) system (AppSec Reviewer). Exposed to other teams only through A2A.",
+    "supportedInterfaces": [
+     {
+      "url": "http://127.0.0.1:8704/",
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "1.0"
+     }
+    ],
+    "provider": {
+     "url": "http://localhost",
+     "organization": "A2A Constellation demo"
+    },
+    "version": "1.0.0",
+    "capabilities": {
+     "streaming": true
+    },
+    "defaultInputModes": [
+     "text/plain",
+     "application/json"
+    ],
+    "defaultOutputModes": [
+     "text/plain",
+     "application/json"
+    ],
+    "skills": [
+     {
+      "id": "security-review",
+      "name": "Security review",
+      "description": "Reviews a code change for injection, data exposure and supply-chain risk.",
+      "tags": [
+       "security",
+       "appsec",
+       "review"
+      ],
+      "examples": [
+       "Security review requested for this diff"
+      ]
+     }
+    ]
+   },
+   "seq": 128
+  },
+  {
+   "type": "a2a.request",
+   "run": "20261127-141423-af94",
+   "ts": 1795769087438,
+   "team": "engineering",
+   "frm": "engineering",
+   "to": "security",
+   "method": "SendStreamingMessage",
+   "label": "Review build",
+   "text": "Security review requested.\n\ndiff --git a/src/theme/ThemeProvider.tsx b/src/theme/ThemeProvider.tsx\nnew file mode 100644\n+export type Theme = 'system' | 'light' | 'dark';\n+\n+export function ThemeProvider({ children }: { children: React.ReactNode }) {\n+  const [theme, setTheme] = useState<Theme>(() => readSavedTheme() ?? 'system');\n+  const resolved = useResolvedTheme(theme); // follows prefers-color-scheme for 'system'\n+  useEffect(() => {\n+    document.documentElement.dataset.theme = resolved;\n+    saveTheme(theme); // localStorage + PATCH /api/me/preferences\n+  }, [theme, resolved]);\n+  retur",
+   "taskId": null,
+   "payload": {
+    "jsonrpc": "2.0",
+    "method": "SendStreamingMessage",
+    "params": {
+     "message": {
+      "messageId": "4e71ee54-7163-4833-ab8e-372afbc8608b",
+      "role": "ROLE_USER",
+      "parts": [
+       {
+        "text": "Security review requested.\n\ndiff --git a/src/theme/ThemeProvider.tsx b/src/theme/ThemeProvider.tsx\nnew file mode 100644\n+export type Theme = 'system' | 'light' | 'dark';\n+\n+export function ThemeProvider({ children }: { children: React.ReactNode }) {\n+  const [theme, setTheme] = useState<Theme>(() => readSavedTheme() ?? 'system');\n+  const resolved = useResolvedTheme(theme); // follows prefers-color-scheme for 'system'\n+  useEffect(() => {\n+    document.documentElement.dataset.theme = resolved;\n+    saveTheme(theme); // localStorage + PATCH /api/me/preferences\n+  }, [theme, resolved]);\n+  return <ThemeContext.Provider value={{ theme, setTheme }}>{children}</ThemeContext.Provider>;\n+}\ndiff --git a/src/styles/tokens.css b/src/styles/tokens.css\n+:root { --bg: #ffffff; --text: #111827; --text-muted: #4b5563; }\n+[data-theme='dark'] { --bg: #0b1020; --text: #e5e7eb; --text-muted: #9ca3af; }\ndiff --git a/src/settings/Appearance.tsx b/src/settings/Appearance.tsx\n+<SegmentedControl label=\"Theme\" options={['System', 'Light', 'Dark']} value={theme} onChange={setTheme} />\ndiff --git a/api/preferences.py b/api/preferences.py\n+@router.patch(\"/me/preferences\")\n+async def update_preferences(body: Preferences, user=Depends(current_user)):\n+    user.theme = body.theme  # 'system' | 'light' | 'dark'\n"
+       }
+      ],
+      "metadata": {
+       "demo": {
+        "brain": "mock",
+        "qaFailOnce": true,
+        "askHuman": true
+       },
+       "request": "Add a dark-mode toggle to our app",
+       "run": "20261127-141423-af94"
+      }
+     }
+    }
+   },
+   "seq": 129
+  },
+  {
+   "type": "a2a.event",
+   "run": "20261127-141423-af94",
+   "ts": 1795769087456,
+   "team": "engineering",
+   "frm": "engineering",
+   "to": "product",
+   "payload": {
+    "statusUpdate": {
+     "taskId": "74d79ae9-c086-4946-8bbb-7f8e101700a9",
+     "contextId": "ecd7461f-d83b-4c1b-9313-e12fc3381596",
+     "status": {
+      "state": "TASK_STATE_WORKING",
+      "message": {
+       "messageId": "e51ccaa7-a631-4958-bf73-69ea47d37922",
+       "contextId": "ecd7461f-d83b-4c1b-9313-e12fc3381596",
+       "taskId": "74d79ae9-c086-4946-8bbb-7f8e101700a9",
+       "role": "ROLE_AGENT",
+       "parts": [
+        {
+         "text": "Security review"
+        }
+       ]
+      },
+      "timestamp": "2026-11-27T08:44:47.438325Z"
+     }
+    }
+   },
+   "kind": "status_update",
+   "state": "working",
+   "text": "Security review",
+   "taskId": "74d79ae9-c086-4946-8bbb-7f8e101700a9",
+   "seq": 130
+  },
+  {
+   "type": "internal.msg",
+   "run": "20261127-141423-af94",
+   "ts": 1795769087468,
+   "team": "security",
+   "frm": "Security Lead",
+   "to": "AppSec Reviewer",
+   "text": "diff \u00b7 22 lines",
+   "via": "function call",
+   "seq": 131
+  },
+  {
+   "type": "a2a.event",
+   "run": "20261127-141423-af94",
+   "ts": 1795769087525,
+   "team": "security",
+   "frm": "security",
+   "to": "engineering",
+   "payload": {
+    "task": {
+     "id": "9008194a-c007-4512-abbd-fcda9642846d",
+     "contextId": "d3347572-a43b-45d3-9645-8d6362bc60a3",
+     "status": {
+      "state": "TASK_STATE_SUBMITTED"
+     }
+    }
+   },
+   "kind": "task",
+   "state": "submitted",
+   "taskId": "9008194a-c007-4512-abbd-fcda9642846d",
+   "seq": 132
+  },
+  {
+   "type": "a2a.event",
+   "run": "20261127-141423-af94",
+   "ts": 1795769087525,
+   "team": "security",
+   "frm": "security",
+   "to": "engineering",
+   "payload": {
+    "statusUpdate": {
+     "taskId": "9008194a-c007-4512-abbd-fcda9642846d",
+     "contextId": "d3347572-a43b-45d3-9645-8d6362bc60a3",
+     "status": {
+      "state": "TASK_STATE_WORKING",
+      "message": {
+       "messageId": "6f7cbc18-ea04-42a1-a83c-ef6be9f99280",
+       "contextId": "d3347572-a43b-45d3-9645-8d6362bc60a3",
+       "taskId": "9008194a-c007-4512-abbd-fcda9642846d",
+       "role": "ROLE_AGENT",
+       "parts": [
+        {
+         "text": "Reviewing the diff"
+        }
+       ]
+      },
+      "timestamp": "2026-11-27T08:44:47.468552Z"
+     }
+    }
+   },
+   "kind": "status_update",
+   "state": "working",
+   "text": "Reviewing the diff",
+   "taskId": "9008194a-c007-4512-abbd-fcda9642846d",
+   "seq": 133
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769087468,
+   "team": "security",
+   "agent": "AppSec Reviewer",
+   "state": "busy",
+   "note": "appsec-review",
+   "seq": 134
+  },
+  {
+   "type": "cost",
+   "run": "20261127-141423-af94",
+   "ts": 1795769088587,
+   "team": "security",
+   "agent": "AppSec Reviewer",
+   "mode": "mock",
+   "model": "mock",
+   "tokensIn": 395,
+   "tokensOut": 52,
+   "usd": 0.0,
+   "estHaikuUsd": 6.55e-05,
+   "seq": 135
+  },
+  {
+   "type": "a2a.event",
+   "run": "20261127-141423-af94",
+   "ts": 1795769088595,
+   "team": "security",
+   "frm": "security",
+   "to": "engineering",
+   "payload": {
+    "artifactUpdate": {
+     "taskId": "9008194a-c007-4512-abbd-fcda9642846d",
+     "contextId": "d3347572-a43b-45d3-9645-8d6362bc60a3",
+     "artifact": {
+      "artifactId": "b874cd1d-0ce1-4869-8012-ba132d79df50",
+      "name": "security-review.md",
+      "parts": [
+       {
+        "text": "AppSec review: PASS, no findings.\n- Theme value is an enum, validated server-side (no injection path).\n- localStorage holds only the theme string, no PII or tokens.\n- No new third-party scripts; CSP unchanged.",
+        "mediaType": "text/markdown"
+       },
+       {
+        "data": {
+         "findings": 0.0,
+         "verdict": "pass"
+        },
+        "mediaType": "application/json"
+       }
+      ]
+     }
+    }
+   },
+   "kind": "artifact_update",
+   "artifact": {
+    "name": "security-review.md",
+    "text": "AppSec review: PASS, no findings.\n- Theme value is an enum, validated server-side (no injection path).\n- localStorage holds only the theme string, no PII or tokens.\n- No new third-party scripts; CSP unchanged.",
+    "data": {
+     "findings": 0.0,
+     "verdict": "pass"
+    }
+   },
+   "taskId": "9008194a-c007-4512-abbd-fcda9642846d",
+   "seq": 136
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769088587,
+   "team": "security",
+   "agent": "AppSec Reviewer",
+   "state": "idle",
+   "note": "AppSec review: PASS, no findings.",
+   "seq": 137
+  },
+  {
+   "type": "a2a.event",
+   "run": "20261127-141423-af94",
+   "ts": 1795769088596,
+   "team": "security",
+   "frm": "security",
+   "to": "engineering",
+   "payload": {
+    "statusUpdate": {
+     "taskId": "9008194a-c007-4512-abbd-fcda9642846d",
+     "contextId": "d3347572-a43b-45d3-9645-8d6362bc60a3",
+     "status": {
+      "state": "TASK_STATE_COMPLETED",
+      "message": {
+       "messageId": "03167ffc-24ea-4bf7-8c09-11d80874a00b",
+       "contextId": "d3347572-a43b-45d3-9645-8d6362bc60a3",
+       "taskId": "9008194a-c007-4512-abbd-fcda9642846d",
+       "role": "ROLE_AGENT",
+       "parts": [
+        {
+         "text": "Security review passed."
+        }
+       ]
+      },
+      "timestamp": "2026-11-27T08:44:48.588452Z"
+     }
+    }
+   },
+   "kind": "status_update",
+   "state": "completed",
+   "text": "Security review passed.",
+   "taskId": "9008194a-c007-4512-abbd-fcda9642846d",
+   "seq": 138
+  },
+  {
+   "type": "internal.msg",
+   "run": "20261127-141423-af94",
+   "ts": 1795769088587,
+   "team": "security",
+   "frm": "AppSec Reviewer",
+   "to": "Security Lead",
+   "text": "AppSec review: PASS, no findings.\n- Theme value is an enum, validated server-side (no injection path).\n- localStorage holds only the theme string, no PII or tokens.\n- No new third-party scripts; CSP unchanged.",
+   "via": "return value",
+   "seq": 139
+  },
+  {
+   "type": "a2a.event",
+   "run": "20261127-141423-af94",
+   "ts": 1795769088599,
+   "team": "engineering",
+   "frm": "engineering",
+   "to": "product",
+   "payload": {
+    "artifactUpdate": {
+     "taskId": "74d79ae9-c086-4946-8bbb-7f8e101700a9",
+     "contextId": "ecd7461f-d83b-4c1b-9313-e12fc3381596",
+     "artifact": {
+      "artifactId": "d895b6a8-69e5-4952-a8d3-5a305f4faef1",
+      "name": "security-review.md",
+      "parts": [
+       {
+        "text": "AppSec review: PASS, no findings.\n- Theme value is an enum, validated server-side (no injection path).\n- localStorage holds only the theme string, no PII or tokens.\n- No new third-party scripts; CSP unchanged.",
+        "mediaType": "text/markdown"
+       },
+       {
+        "data": {
+         "verdict": "pass",
+         "findings": 0.0
+        },
+        "mediaType": "application/json"
+       }
+      ]
+     }
+    }
+   },
+   "kind": "artifact_update",
+   "artifact": {
+    "name": "security-review.md",
+    "text": "AppSec review: PASS, no findings.\n- Theme value is an enum, validated server-side (no injection path).\n- localStorage holds only the theme string, no PII or tokens.\n- No new third-party scripts; CSP unchanged.",
+    "data": {
+     "verdict": "pass",
+     "findings": 0.0
+    }
+   },
+   "taskId": "74d79ae9-c086-4946-8bbb-7f8e101700a9",
+   "seq": 140
+  },
+  {
+   "type": "a2a.event",
+   "run": "20261127-141423-af94",
+   "ts": 1795769088600,
+   "team": "engineering",
+   "frm": "engineering",
+   "to": "product",
+   "payload": {
+    "statusUpdate": {
+     "taskId": "74d79ae9-c086-4946-8bbb-7f8e101700a9",
+     "contextId": "ecd7461f-d83b-4c1b-9313-e12fc3381596",
+     "status": {
+      "state": "TASK_STATE_COMPLETED",
+      "message": {
+       "messageId": "9228f48e-b48d-4f9d-b66b-c725860ecd9c",
+       "contextId": "ecd7461f-d83b-4c1b-9313-e12fc3381596",
+       "taskId": "74d79ae9-c086-4946-8bbb-7f8e101700a9",
+       "role": "ROLE_AGENT",
+       "parts": [
+        {
+         "text": "Build complete, tested, security-reviewed."
+        }
+       ]
+      },
+      "timestamp": "2026-11-27T08:44:48.597587Z"
+     }
+    }
+   },
+   "kind": "status_update",
+   "state": "completed",
+   "text": "Build complete, tested, security-reviewed.",
+   "taskId": "74d79ae9-c086-4946-8bbb-7f8e101700a9",
+   "seq": 141
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769088605,
+   "team": "product",
+   "agent": "Product Manager",
+   "state": "busy",
+   "note": "release-notes",
+   "seq": 142
+  },
+  {
+   "type": "a2a.event",
+   "run": "20261127-141423-af94",
+   "ts": 1795769088607,
+   "team": "product",
+   "frm": "product",
+   "to": "human",
+   "payload": {
+    "artifactUpdate": {
+     "taskId": "fbf96b11-7276-4616-820e-786ec4004188",
+     "contextId": "2797c2b8-1dd6-4ed9-ba4a-65fd1017f2aa",
+     "artifact": {
+      "artifactId": "4904aa62-7a2b-448f-9f59-de0993ce0b34",
+      "name": "change.diff",
+      "parts": [
+       {
+        "text": "diff --git a/src/theme/ThemeProvider.tsx b/src/theme/ThemeProvider.tsx\nnew file mode 100644\n+export type Theme = 'system' | 'light' | 'dark';\n+\n+export function ThemeProvider({ children }: { children: React.ReactNode }) {\n+  const [theme, setTheme] = useState<Theme>(() => readSavedTheme() ?? 'system');\n+  const resolved = useResolvedTheme(theme); // follows prefers-color-scheme for 'system'\n+  useEffect(() => {\n+    document.documentElement.dataset.theme = resolved;\n+    saveTheme(theme); // localStorage + PATCH /api/me/preferences\n+  }, [theme, resolved]);\n+  return <ThemeContext.Provider value={{ theme, setTheme }}>{children}</ThemeContext.Provider>;\n+}\ndiff --git a/src/styles/tokens.css b/src/styles/tokens.css\n+:root { --bg: #ffffff; --text: #111827; --text-muted: #4b5563; }\n+[data-theme='dark'] { --bg: #0b1020; --text: #e5e7eb; --text-muted: #9ca3af; }\ndiff --git a/src/settings/Appearance.tsx b/src/settings/Appearance.tsx\n+<SegmentedControl label=\"Theme\" options={['System', 'Light', 'Dark']} value={theme} onChange={setTheme} />\ndiff --git a/api/preferences.py b/api/preferences.py\n+@router.patch(\"/me/preferences\")\n+async def update_preferences(body: Preferences, user=Depends(current_user)):\n+    user.theme = body.theme  # 'system' | 'light' | 'dark'\n",
+        "mediaType": "text/markdown"
+       }
+      ]
+     }
+    }
+   },
+   "kind": "artifact_update",
+   "artifact": {
+    "name": "change.diff",
+    "text": "diff --git a/src/theme/ThemeProvider.tsx b/src/theme/ThemeProvider.tsx\nnew file mode 100644\n+export type Theme = 'system' | 'light' | 'dark';\n+\n+export function ThemeProvider({ children }: { children: React.ReactNode }) {\n+  const [theme, setTheme] = useState<Theme>(() => readSavedTheme() ?? 'system');\n+  const resolved = useResolvedTheme(theme); // follows prefers-color-scheme for 'system'\n+  useEffect(() => {\n+    document.documentElement.dataset.theme = resolved;\n+    saveTheme(theme); // localStorage + PATCH /api/me/preferences\n+  }, [theme, resolved]);\n+  return <ThemeContext.Provider value={{ theme, setTheme }}>{children}</ThemeContext.Provider>;\n+}\ndiff --git a/src/styles/tokens.css b/src/styles/tokens.css\n+:root { --bg: #ffffff; --text: #111827; --text-muted: #4b5563; }\n+[data-theme='dark'] { --bg: #0b1020; --text: #e5e7eb; --text-muted: #9ca3af; }\ndiff --git a/src/settings/Appearance.tsx b/src/settings/Appearance.tsx\n+<SegmentedControl label=\"Theme\" options={['System', 'Light', 'Dark']} value={theme} onChange={setTheme} />\ndiff --git a/api/preferences.py b/api/preferences.py\n+@router.patch(\"/me/preferences\")\n+async def update_preferences(body: Preferences, user=Depends(current_user)):\n+    user.theme = body.theme  # 'system' | 'light' | 'dark'\n",
+    "data": null
+   },
+   "taskId": "fbf96b11-7276-4616-820e-786ec4004188",
+   "seq": 143
+  },
+  {
+   "type": "a2a.event",
+   "run": "20261127-141423-af94",
+   "ts": 1795769088609,
+   "team": "product",
+   "frm": "product",
+   "to": "human",
+   "payload": {
+    "artifactUpdate": {
+     "taskId": "fbf96b11-7276-4616-820e-786ec4004188",
+     "contextId": "2797c2b8-1dd6-4ed9-ba4a-65fd1017f2aa",
+     "artifact": {
+      "artifactId": "8cb8260a-3991-472a-aad4-808d8dbbbeb5",
+      "name": "test-report.json",
+      "parts": [
+       {
+        "text": "Verdict: PASS. All suites green. Build approved for release.\n\n- API Tester: PASS 6/6: PATCH /api/me/preferences validates enum, persists, returns 200.\n- A11y Tester: PASS: axe-core 0 violations; keyboard toggle reachable; focus ring visible in both themes.\n- UI Tester: PASS 14/14 UI snapshots (light + dark, desktop + mobile).",
+        "mediaType": "text/markdown"
+       },
+       {
+        "data": {
+         "suites": {
+          "API Tester": "PASS 6/6: PATCH /api/me/preferences validates enum, persists, returns 200.",
+          "UI Tester": "PASS 14/14 UI snapshots (light + dark, desktop + mobile).",
+          "A11y Tester": "PASS: axe-core 0 violations; keyboard toggle reachable; focus ring visible in both themes."
+         },
+         "round": 2.0,
+         "defects": [],
+         "verdict": "pass"
+        },
+        "mediaType": "application/json"
+       }
+      ]
+     }
+    }
+   },
+   "kind": "artifact_update",
+   "artifact": {
+    "name": "test-report.json",
+    "text": "Verdict: PASS. All suites green. Build approved for release.\n\n- API Tester: PASS 6/6: PATCH /api/me/preferences validates enum, persists, returns 200.\n- A11y Tester: PASS: axe-core 0 violations; keyboard toggle reachable; focus ring visible in both themes.\n- UI Tester: PASS 14/14 UI snapshots (light + dark, desktop + mobile).",
+    "data": {
+     "suites": {
+      "API Tester": "PASS 6/6: PATCH /api/me/preferences validates enum, persists, returns 200.",
+      "UI Tester": "PASS 14/14 UI snapshots (light + dark, desktop + mobile).",
+      "A11y Tester": "PASS: axe-core 0 violations; keyboard toggle reachable; focus ring visible in both themes."
+     },
+     "round": 2.0,
+     "defects": [],
+     "verdict": "pass"
+    }
+   },
+   "taskId": "fbf96b11-7276-4616-820e-786ec4004188",
+   "seq": 144
+  },
+  {
+   "type": "a2a.event",
+   "run": "20261127-141423-af94",
+   "ts": 1795769088609,
+   "team": "product",
+   "frm": "product",
+   "to": "human",
+   "payload": {
+    "artifactUpdate": {
+     "taskId": "fbf96b11-7276-4616-820e-786ec4004188",
+     "contextId": "2797c2b8-1dd6-4ed9-ba4a-65fd1017f2aa",
+     "artifact": {
+      "artifactId": "dab30981-07a4-4c27-b23d-34c9eaa00bb7",
+      "name": "security-review.md",
+      "parts": [
+       {
+        "text": "AppSec review: PASS, no findings.\n- Theme value is an enum, validated server-side (no injection path).\n- localStorage holds only the theme string, no PII or tokens.\n- No new third-party scripts; CSP unchanged.",
+        "mediaType": "text/markdown"
+       },
+       {
+        "data": {
+         "findings": 0.0,
+         "verdict": "pass"
+        },
+        "mediaType": "application/json"
+       }
+      ]
+     }
+    }
+   },
+   "kind": "artifact_update",
+   "artifact": {
+    "name": "security-review.md",
+    "text": "AppSec review: PASS, no findings.\n- Theme value is an enum, validated server-side (no injection path).\n- localStorage holds only the theme string, no PII or tokens.\n- No new third-party scripts; CSP unchanged.",
+    "data": {
+     "findings": 0.0,
+     "verdict": "pass"
+    }
+   },
+   "taskId": "fbf96b11-7276-4616-820e-786ec4004188",
+   "seq": 145
+  },
+  {
+   "type": "cost",
+   "run": "20261127-141423-af94",
+   "ts": 1795769089650,
+   "team": "product",
+   "agent": "Product Manager",
+   "mode": "mock",
+   "model": "mock",
+   "tokensIn": 88,
+   "tokensOut": 66,
+   "usd": 0.0,
+   "estHaikuUsd": 4.18e-05,
+   "seq": 146
+  },
+  {
+   "type": "a2a.event",
+   "run": "20261127-141423-af94",
+   "ts": 1795769089659,
+   "team": "product",
+   "frm": "product",
+   "to": "human",
+   "payload": {
+    "artifactUpdate": {
+     "taskId": "fbf96b11-7276-4616-820e-786ec4004188",
+     "contextId": "2797c2b8-1dd6-4ed9-ba4a-65fd1017f2aa",
+     "artifact": {
+      "artifactId": "caeb2e26-d35b-4d03-b3bf-d16c09ef115c",
+      "name": "release-notes.md",
+      "parts": [
+       {
+        "text": "# Release notes: Dark mode\n- New: Settings > Appearance > Theme (System, Light, Dark).\n- Defaults to your OS setting; your choice is remembered on this device.\n- All screens pass WCAG AA contrast in both themes.\n- Reviewed by QA (2 rounds) and Security (no findings).",
+        "mediaType": "text/markdown"
+       }
+      ]
+     }
+    }
+   },
+   "kind": "artifact_update",
+   "artifact": {
+    "name": "release-notes.md",
+    "text": "# Release notes: Dark mode\n- New: Settings > Appearance > Theme (System, Light, Dark).\n- Defaults to your OS setting; your choice is remembered on this device.\n- All screens pass WCAG AA contrast in both themes.\n- Reviewed by QA (2 rounds) and Security (no findings).",
+    "data": null
+   },
+   "taskId": "fbf96b11-7276-4616-820e-786ec4004188",
+   "seq": 147
+  },
+  {
+   "type": "agent.state",
+   "run": "20261127-141423-af94",
+   "ts": 1795769089650,
+   "team": "product",
+   "agent": "Product Manager",
+   "state": "idle",
+   "note": "Release notes: Dark mode",
+   "seq": 148
+  },
+  {
+   "type": "a2a.event",
+   "run": "20261127-141423-af94",
+   "ts": 1795769089660,
+   "team": "product",
+   "frm": "product",
+   "to": "human",
+   "payload": {
+    "statusUpdate": {
+     "taskId": "fbf96b11-7276-4616-820e-786ec4004188",
+     "contextId": "2797c2b8-1dd6-4ed9-ba4a-65fd1017f2aa",
+     "status": {
+      "state": "TASK_STATE_COMPLETED",
+      "message": {
+       "messageId": "ea27fe6c-784e-458c-b6da-5de1434e6300",
+       "contextId": "2797c2b8-1dd6-4ed9-ba4a-65fd1017f2aa",
+       "taskId": "fbf96b11-7276-4616-820e-786ec4004188",
+       "role": "ROLE_AGENT",
+       "parts": [
+        {
+         "text": "Shipped. Release notes attached."
+        }
+       ]
+      },
+      "timestamp": "2026-11-27T08:44:49.652619Z"
+     }
+    }
+   },
+   "kind": "status_update",
+   "state": "completed",
+   "text": "Shipped. Release notes attached.",
+   "taskId": "fbf96b11-7276-4616-820e-786ec4004188",
+   "seq": 149
+  },
+  {
+   "type": "run.end",
+   "run": "20261127-141423-af94",
+   "ts": 1795769089661,
+   "team": "human",
+   "state": "completed",
+   "durationMs": 25940,
+   "artifacts": [
+    "change.diff",
+    "test-report.json",
+    "security-review.md",
+    "release-notes.md"
+   ],
+   "seq": 150
+  }
+ ]
+}
